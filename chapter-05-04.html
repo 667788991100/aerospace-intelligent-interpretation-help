@@ -1,0 +1,582 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="zh-CN" data-content_root="./">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>5.4 模型算法开发 &mdash; 航空信息要素智能解译分系统用户帮助中心</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+      <link rel="stylesheet" type="text/css" href="_static/css/custom.css?v=821b05bb" />
+
+  
+    <link rel="shortcut icon" href="_static/help-center-logo.svg"/>
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=7d86a446"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+      <script src="_static/copybutton.js?v=eef4a3d2"></script>
+      <script src="_static/translations.js?v=540d3cec"></script>
+      <script src="_static/js/custom.js?v=87926f79"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="索引" href="genindex.html" />
+    <link rel="search" title="搜索" href="search.html" />
+    <link rel="next" title="5.5 模型训练与运行" href="chapter-05-05.html" />
+    <link rel="prev" title="5.3 样本制作与管理" href="chapter-05-03.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="index.html" class="icon icon-home">
+            航空信息要素智能解译分系统用户帮助中心
+              <img src="_static/help-center-logo.svg" class="logo" alt="Logo"/>
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="搜索文档" aria-label="搜索文档" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="导航菜单">
+              <p class="caption" role="heading"><span class="caption-text">用户手册</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="index.html">首页</a></li>
+<li class="toctree-l1"><a class="reference internal" href="document-info.html">文档信息</a></li>
+<li class="toctree-l1"><a class="reference internal" href="getting-started.html">快速开始</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="getting-started.html#id2">开始前检查</a></li>
+<li class="toctree-l2"><a class="reference internal" href="getting-started.html#id3">推荐阅读顺序</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="chapter-01-overview.html">1 引言</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="chapter-01-01.html">1.1 编写目的</a></li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-01-02.html">1.2 背景</a></li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-01-03.html">1.3 术语和定义</a></li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-01-04.html">1.4 参考资料</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="chapter-02-overview.html">2 运行环境要求</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="chapter-02-01.html">2.1 硬件环境</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-02-01.html#id2">2.1.1 服务器资源摘要</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-02-02.html">2.2 支持软件</a></li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-02-03.html">2.3 数据结构</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="chapter-03-overview.html">3 软件配置</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="chapter-03-01.html">3.1 软件安装</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-03-01.html#id2">3.1.1 容器环境与服务启动核查</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-03-02.html">3.2 参数配置</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-03-02.html#id2">3.2.1 盘阵挂载与访问核查</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="chapter-04-overview.html">4 软件综述</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="chapter-04-01.html">4.1 系统功能组成</a></li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-04-02.html">4.2 系统功能导航说明</a></li>
+</ul>
+</li>
+<li class="toctree-l1 current"><a class="reference internal" href="chapter-05-overview.html">5 系统功能操作说明</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="chapter-05-01.html">5.1 系统入口与主界面</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-01.html#id2">5.1.1 登录系统并确认主界面</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-05-02.html">5.2 数据管理</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-02.html#id2">5.2.1 资源浏览器</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-02.html#id3">5.2.1.1 浏览数据卷、目录和文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-02.html#id4">5.2.1.2 检索并查看解译成果</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-02.html#id5">5.2.1.3 执行成果入库</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-02.html#id6">5.2.2 数据上传、刷新与影像处理</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-02.html#id7">5.2.2.1 上传数据并检查结果</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-02.html#id8">5.2.2.2 刷新目录与页面缓存</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-02.html#id9">5.2.2.3 构建影像金字塔</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-02.html#id10">5.2.2.4 执行几何校正</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-02.html#id11">5.2.2.5 执行投影变换</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-02.html#id12">5.2.2.6 执行虚拟投影变换</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-05-03.html">5.3 样本制作与管理</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-03.html#id2">5.3.1 样本任务与方案</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-03.html#id3">5.3.1.1 创建并分配样本任务</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-03.html#id4">5.3.1.2 维护样本分类方案</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-03.html#id5">5.3.2 样本标注与质检</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-03.html#id6">5.3.2.1 执行点、线和面标注</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-03.html#id7">5.3.2.2 执行样本质量检查</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-03.html#id8">5.3.3 样本增广、入库与输出</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-03.html#id9">5.3.3.1 创建样本增广任务</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-03.html#id10">5.3.3.2 管理、切分并输出样本瓦片</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2 current"><a class="current reference internal" href="#">5.4 模型算法开发</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#id2">5.4.1 在线代码开发与调试</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#id3">5.4.1.1 选择源程序并进入在线编辑器</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id4">5.4.1.2 运行代码并定位错误</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="#id5">5.4.2 环境、参数与版本</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#id6">5.4.2.1 维护开发环境和镜像</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id7">5.4.2.2 配置超参数并管理代码版本</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#id8">5.4.2.3 归档训练模型</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-05-05.html">5.5 模型训练与运行</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-05.html#id2">5.5.1 训练任务配置与调度</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-05.html#id3">5.5.1.1 创建训练任务</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-05.html#id4">5.5.1.2 查看任务状态和详情</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-05.html#id5">5.5.2 日志、监控与精度验证</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-05.html#id6">5.5.2.1 查看训练日志和资源监控</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-05.html#id7">5.5.2.2 查看训练精度和参数</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-05.html#id8">5.5.3 模型封装、发布与判识预测</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-05.html#id9">5.5.3.1 封装并发布模型</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-05.html#id10">5.5.3.2 创建大幅影像推理任务</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-05.html#id11">5.5.3.3 处理、导出和优化预测成果</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-05.html#id12">5.5.3.4 验证预测精度并抽检成果</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-05-06.html">5.6 可视化工作流</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-06.html#id2">5.6.1 流程设计</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-06.html#id3">5.6.1.1 创建工作流并连接节点</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-06.html#id4">5.6.1.2 添加并配置算法工具箱节点</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-06.html#id5">5.6.2 启动工作流并查看日志</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-05-07.html">5.7 航空遥感智能体</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-07.html#id2">5.7.1 知识问答与数据检索</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-07.html#id3">5.7.1.1 进行专业知识问答和澄清</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-07.html#id4">5.7.1.2 检索时空数据</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-07.html#id5">5.7.2 受控执行与辅助决策</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-07.html#id6">5.7.2.1 核对自动填参与受控执行</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-07.html#id7">5.7.2.2 规划并跟踪智能体任务</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-07.html#id8">5.7.2.3 使用诊断树处理任务异常</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-07.html#id9">5.7.2.4 创建多方案辅助决策</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-07.html#id10">5.7.3 生成并复核智能报告</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-05-08.html">5.8 研发协同管理</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-08.html#id2">5.8.1 申请、审核并进入工作空间</a></li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-08.html#harborgitlab">5.8.2 Harbor、GitLab与知识库</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-08.html#harbor">5.8.2.1 浏览Harbor镜像仓库</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-08.html#gitlab">5.8.2.2 使用GitLab管理源代码</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-08.html#ragflow">5.8.2.3 使用RAGFlow创建和维护知识库文档</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-05-09.html">5.9 系统管理</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-09.html#id2">5.9.1 用户、角色与审计</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-09.html#id3">5.9.1.1 创建和维护用户</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-09.html#id4">5.9.1.2 配置角色权限并核验</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-09.html#id5">5.9.1.3 查看资源与审计信息</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="chapter-06-overview.html">6 解译模型库</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="chapter-06-01.html">6.1 算法平台</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-06-01.html#id2">6.1.1 系统模型</a></li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-06-01.html#id3">6.1.2 常用工具</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="chapter-07-overview.html">7 模型集成与运行验证</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="chapter-07-01.html">7.1 功能概述</a></li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-07-02.html">7.2 集成前准备</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-02.html#id2">7.2.1 计算节点与运行环境</a></li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-02.html#id3">7.2.2 文件、权限与服务检查</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-07-03.html">7.3 模型文件与资源准备</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-03.html#id2">7.3.1 准备模型交付件</a></li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-03.html#gpuonnx">7.3.2 在GPU节点导出ONNX</a></li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-03.html#npuom">7.3.3 在NPU节点转换OM</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-07-04.html">7.4 模型接入与参数配置</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-04.html#id2">7.4.1 配置平台环境变量</a></li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-04.html#id3">7.4.2 核对输入、输出与模型解析</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-07-05.html">7.5 模型部署与服务启动</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-05.html#om">7.5.1 执行OM单图验证</a></li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-05.html#npu">7.5.2 构建并启动NPU容器</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-07-06.html">7.6 集成问题处理与配置修正</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-06.html#id2">7.6.1 输出目录配置冲突</a></li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-06.html#id3">7.6.2 模型、输入或形状不匹配</a></li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-06.html#kafka">7.6.3 Kafka上报异常</a></li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-06.html#id4">7.6.4 批量任务部分失败</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-07-07.html">7.7 运行与推理验证</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-07.html#id2">7.7.1 执行最小任务</a></li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-07.html#id3">7.7.2 执行小批量与异常验证</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-07-08.html">7.8 常见问题与注意事项</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="chapter-08-overview.html">8 运行故障后的恢复过程</a></li>
+<li class="toctree-l1"><a class="reference internal" href="appendix-overview.html">附录：常见问题解答</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="移动版导航菜单" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">航空信息要素智能解译分系统用户帮助中心</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content style-external-links">
+          <div role="navigation" aria-label="页面导航">
+  <ul class="wy-breadcrumbs">
+      <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="chapter-05-overview.html">5 系统功能操作说明</a></li>
+      <li class="breadcrumb-item active">5.4 模型算法开发</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <blockquote>
+<div><p>所属章节：<a class="reference internal" href="chapter-05-overview.html"><span class="std std-doc">5 系统功能操作说明</span></a></p>
+</div></blockquote>
+<section id="id1">
+<h1>5.4 模型算法开发<a class="headerlink" href="#id1" title="链接到此标题。"></a></h1>
+<p>模块用途：开发项目使用Git仓库与镜像环境承载代码，调试通过后形成可训练版本，并将训练模型归档到模型管理或模型库。代码版本、环境版本和模型版本不得混用。</p>
+<p>适用角色：算法开发人员维护模板、代码、依赖环境和超参数；项目负责人审核项目与版本；镜像或仓库管理员维护可复用的环境和代码访问权限。</p>
+<p>页面组成：开发功能在项目列表、模板配置、在线编辑器、运行输出、环境管理、超参数和模型归档页面之间切换。页面上显示的仓库、分支、环境和版本是复现实验的关键依据。</p>
+<section id="id2">
+<h2>5.4.1 在线代码开发与调试<a class="headerlink" href="#id2" title="链接到此标题。"></a></h2>
+<section id="id3">
+<h3>5.4.1.1 选择源程序并进入在线编辑器<a class="headerlink" href="#id3" title="链接到此标题。"></a></h3>
+<p>功能说明：模型开发项目将代码仓库、运行环境和算力资源组织在同一工作空间。在线编辑器用于浏览目录、修改源文件和保存代码。</p>
+<p>适用用户：算法开发人员维护模板、代码、依赖环境和超参数。</p>
+<p>入口路径：左侧导航“模型算法开发”→“在线代码开发与调试”</p>
+<p>页面布局：开发功能在项目列表、模板配置、在线编辑器、运行输出、环境管理、超参数和模型归档页面之间切换。页面上显示的仓库、分支、环境和版本是复现实验的关键依据。</p>
+<p>操作前提：开发项目和代码仓库已创建；当前账号具有仓库和工作空间权限；运行环境处于可用状态。</p>
+<p>参数与字段：操作“选择源程序并进入在线编辑器”时，页面字段应按“对象—配置—输出—状态”的顺序核对。对象类字段用于确定项目、任务、数据、模型或成员；配置类字段决定处理方式；输出类字段决定成果名称和保存位置；状态类字段用于判断是否已经受理、运行或完成。</p>
+<p>操作步骤：</p>
+<ol class="arabic simple">
+<li><p>展开“模型算法开发”，进入项目管理并打开目标项目。</p></li>
+<li><p>在源程序或仓库选择页面确认仓库、分支和目标目录。</p></li>
+<li><p>进入在线编辑器，在文件树中打开需要修改的源文件。</p></li>
+<li><p>修改前确认当前分支和版本；完成编辑后保存文件。</p></li>
+<li><p>通过源代码管理查看变更，按项目规范提交并记录说明。</p></li>
+</ol>
+<p class="figure-caption">图5.90展示了源程序选择入口。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-090" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-090.png" alt="源程序选择入口">
+  <figcaption>图5.90 源程序选择入口</figcaption>
+</figure>
+<p>此处的完成标志是页面已经接受当前操作并显示可追踪的对象或状态。对长任务还需进入列表、日志或监控页面继续判断，不能只以弹窗关闭作为成功依据。</p>
+<p class="figure-caption">图5.91展示了源程序选择关键配置。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-091" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-091.png" alt="源程序选择关键配置">
+  <figcaption>图5.91 源程序选择关键配置</figcaption>
+</figure>
+<p>确认本步骤后，应保持输入、任务和输出之间的名称关联。需要返回列表时，使用本步骤产生的任务名、时间或结果位置重新定位，避免与同名历史记录混淆。</p>
+<p class="figure-caption">图5.92展示了源程序选择结果确认。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-092" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-092.png" alt="源程序选择结果确认">
+  <figcaption>图5.92 源程序选择结果确认</figcaption>
+</figure>
+<p>完成<a href="#fig-05-092">图5.92</a>所示步骤后，检查当前选择或配置是否仍显示在页面中，并记录任务名称、版本或输出位置。若页面未进入预期状态，先处理当前异常，不要跳过步骤继续提交。</p>
+<p class="figure-caption">图5.93展示了源代码编辑入口。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-093" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-093.png" alt="源代码编辑入口">
+  <figcaption>图5.93 源代码编辑入口</figcaption>
+</figure>
+<p>页面变化与文字步骤一致时，可继续后续操作；如对象、按钮或状态与<a href="#fig-05-093">图5.93</a>不一致，应复核筛选条件、权限和前一步保存结果，避免在错误对象上继续处理。</p>
+<p class="figure-caption">图5.94展示了源代码编辑结果。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-094" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-094.png" alt="源代码编辑结果">
+  <figcaption>图5.94 源代码编辑结果</figcaption>
+</figure>
+<p>此处的完成标志是页面已经接受当前操作并显示可追踪的对象或状态。对长任务还需进入列表、日志或监控页面继续判断，不能只以弹窗关闭作为成功依据。</p>
+<p>完成判据：编辑器能够打开目标文件，保存后变更仍存在；源代码管理中可识别本次修改。</p>
+<p>异常处理：编辑器空白时检查工作空间状态和仓库权限；保存失败时确认文件权限、磁盘空间和分支状态，避免在不明分支继续修改。</p>
+</section>
+<section id="id4">
+<h3>5.4.1.2 运行代码并定位错误<a class="headerlink" href="#id4" title="链接到此标题。"></a></h3>
+<p>功能说明：开发环境支持启动代码、查看标准输出和错误信息。调试时应先使用小数据和可复现参数，避免直接占用大量算力。</p>
+<p>适用用户：算法开发人员维护模板、代码、依赖环境和超参数。</p>
+<p>入口路径：左侧导航“模型算法开发”→“在线代码开发与调试”</p>
+<p>页面布局：开发功能在项目列表、模板配置、在线编辑器、运行输出、环境管理、超参数和模型归档页面之间切换。页面上显示的仓库、分支、环境和版本是复现实验的关键依据。</p>
+<p>操作前提：代码和依赖已保存；测试数据可访问；已记录入口脚本、参数和预期输出。</p>
+<p>参数与字段：操作“运行代码并定位错误”时，页面字段应按“对象—配置—输出—状态”的顺序核对。对象类字段用于确定项目、任务、数据、模型或成员；配置类字段决定处理方式；输出类字段决定成果名称和保存位置；状态类字段用于判断是否已经受理、运行或完成。</p>
+<p>操作步骤：</p>
+<ol class="arabic simple">
+<li><p>在编辑器或终端确认工作目录、运行环境和入口脚本。</p></li>
+<li><p>使用经过项目确认的命令启动小规模测试。</p></li>
+<li><p>观察执行过程、资源占用和输出日志，记录首个异常时间和堆栈。</p></li>
+<li><p>根据错误定位代码、依赖、路径或参数问题，修改后重新运行同一最小用例。</p></li>
+<li><p>运行通过后保存代码和日志，再扩大数据规模或提交正式任务。</p></li>
+</ol>
+<p class="figure-caption">图5.95展示了代码调试入口。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-095" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-095.png" alt="代码调试入口">
+  <figcaption>图5.95 代码调试入口</figcaption>
+</figure>
+<p>确认本步骤后，应保持输入、任务和输出之间的名称关联。需要返回列表时，使用本步骤产生的任务名、时间或结果位置重新定位，避免与同名历史记录混淆。</p>
+<p class="figure-caption">图5.96展示了代码调试结果。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-096" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-096.png" alt="代码调试结果">
+  <figcaption>图5.96 代码调试结果</figcaption>
+</figure>
+<p>完成<a href="#fig-05-096">图5.96</a>所示步骤后，检查当前选择或配置是否仍显示在页面中，并记录任务名称、版本或输出位置。若页面未进入预期状态，先处理当前异常，不要跳过步骤继续提交。</p>
+<p class="figure-caption">图5.97展示了执行过程监控。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-097" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-097.png" alt="执行过程监控">
+  <figcaption>图5.97 执行过程监控</figcaption>
+</figure>
+<p>页面变化与文字步骤一致时，可继续后续操作；如对象、按钮或状态与<a href="#fig-05-097">图5.97</a>不一致，应复核筛选条件、权限和前一步保存结果，避免在错误对象上继续处理。</p>
+<p class="figure-caption">图5.98展示了查看运行结果。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-098" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-098.png" alt="查看运行结果">
+  <figcaption>图5.98 查看运行结果</figcaption>
+</figure>
+<p>此处的完成标志是页面已经接受当前操作并显示可追踪的对象或状态。对长任务还需进入列表、日志或监控页面继续判断，不能只以弹窗关闭作为成功依据。</p>
+<p>完成判据：最小用例能够稳定完成，退出状态和输出文件正常；修改前后的代码版本、参数和日志可追溯。</p>
+<p>异常处理：异常时优先处理首个有效错误，不要只截取最后一行；涉及平台、镜像或挂载问题时保留日志并联系管理员。</p>
+</section>
+</section>
+<section id="id5">
+<h2>5.4.2 环境、参数与版本<a class="headerlink" href="#id5" title="链接到此标题。"></a></h2>
+<section id="id6">
+<h3>5.4.2.1 维护开发环境和镜像<a class="headerlink" href="#id6" title="链接到此标题。"></a></h3>
+<p>功能说明：环境管理用于检索、创建、打包、共享和复用开发环境。镜像或环境版本应与项目代码和依赖清单对应。</p>
+<p>适用用户：算法开发人员维护模板、代码、依赖环境和超参数。</p>
+<p>入口路径：左侧导航“模型算法开发”→“环境、参数与版本”</p>
+<p>页面布局：开发功能在项目列表、模板配置、在线编辑器、运行输出、环境管理、超参数和模型归档页面之间切换。页面上显示的仓库、分支、环境和版本是复现实验的关键依据。</p>
+<p>操作前提：已确认基础镜像、运行架构和所需依赖；当前账号具有环境维护权限；仓库空间充足。</p>
+<p>参数与字段：操作“维护开发环境和镜像”时，页面字段应按“对象—配置—输出—状态”的顺序核对。对象类字段用于确定项目、任务、数据、模型或成员；配置类字段决定处理方式；输出类字段决定成果名称和保存位置；状态类字段用于判断是否已经受理、运行或完成。</p>
+<p>操作步骤：</p>
+<ol class="arabic simple">
+<li><p>进入环境管理页面，按名称或标签查找已有环境。</p></li>
+<li><p>新建时选择基础环境，配置项目实际需要的依赖并启动构建。</p></li>
+<li><p>构建完成后进入环境执行最小验证，确认解释器、框架和设备可用。</p></li>
+<li><p>通过验证后打包并填写清晰的名称、版本和用途说明。</p></li>
+<li><p>需要共享时设置合适的可见范围，并在项目中固定使用的版本。</p></li>
+</ol>
+<p class="figure-caption">图5.99展示了环境检索。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-099" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-099.png" alt="环境检索">
+  <figcaption>图5.99 环境检索</figcaption>
+</figure>
+<p>确认本步骤后，应保持输入、任务和输出之间的名称关联。需要返回列表时，使用本步骤产生的任务名、时间或结果位置重新定位，避免与同名历史记录混淆。</p>
+<p class="figure-caption">图5.100展示了虚拟环境构建。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-100" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-100.png" alt="虚拟环境构建">
+  <figcaption>图5.100 虚拟环境构建</figcaption>
+</figure>
+<p>完成<a href="#fig-05-100">图5.100</a>所示步骤后，检查当前选择或配置是否仍显示在页面中，并记录任务名称、版本或输出位置。若页面未进入预期状态，先处理当前异常，不要跳过步骤继续提交。</p>
+<p class="figure-caption">图5.101展示了环境打包入口。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-101" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-101.png" alt="环境打包入口">
+  <figcaption>图5.101 环境打包入口</figcaption>
+</figure>
+<p>页面变化与文字步骤一致时，可继续后续操作；如对象、按钮或状态与<a href="#fig-05-101">图5.101</a>不一致，应复核筛选条件、权限和前一步保存结果，避免在错误对象上继续处理。</p>
+<p class="figure-caption">图5.102展示了环境打包结果。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-102" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-102.png" alt="环境打包结果">
+  <figcaption>图5.102 环境打包结果</figcaption>
+</figure>
+<p>此处的完成标志是页面已经接受当前操作并显示可追踪的对象或状态。对长任务还需进入列表、日志或监控页面继续判断，不能只以弹窗关闭作为成功依据。</p>
+<p class="figure-caption">图5.103展示了环境管理。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-103" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-103.png" alt="环境管理">
+  <figcaption>图5.103 环境管理</figcaption>
+</figure>
+<p>确认本步骤后，应保持输入、任务和输出之间的名称关联。需要返回列表时，使用本步骤产生的任务名、时间或结果位置重新定位，避免与同名历史记录混淆。</p>
+<p class="figure-caption">图5.104展示了环境分享。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-104" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-104.png" alt="环境分享">
+  <figcaption>图5.104 环境分享</figcaption>
+</figure>
+<p>完成<a href="#fig-05-104">图5.104</a>所示步骤后，检查当前选择或配置是否仍显示在页面中，并记录任务名称、版本或输出位置。若页面未进入预期状态，先处理当前异常，不要跳过步骤继续提交。</p>
+<p>完成判据：环境状态可用，最小验证通过；在项目中重新选择该版本后可正常启动。</p>
+<p>异常处理：构建失败时查看构建日志和依赖冲突；不得通过关闭证书校验作为常规解决方案，应由管理员配置可信证书。</p>
+</section>
+<section id="id7">
+<h3>5.4.2.2 配置超参数并管理代码版本<a class="headerlink" href="#id7" title="链接到此标题。"></a></h3>
+<p>功能说明：可视化参数面板用于设置模型训练或推理的公开参数；代码版本管理用于将参数、代码和运行结果保持一致。</p>
+<p>适用用户：算法开发人员维护模板、代码、依赖环境和超参数。</p>
+<p>入口路径：左侧导航“模型算法开发”→“环境、参数与版本”</p>
+<p>页面布局：开发功能在项目列表、模板配置、在线编辑器、运行输出、环境管理、超参数和模型归档页面之间切换。页面上显示的仓库、分支、环境和版本是复现实验的关键依据。</p>
+<p>操作前提：目标模型已在项目中打开；参数含义和允许范围已由算法负责人确认。</p>
+<p>参数与字段：操作“配置超参数并管理代码版本”时，页面字段应按“对象—配置—输出—状态”的顺序核对。对象类字段用于确定项目、任务、数据、模型或成员；配置类字段决定处理方式；输出类字段决定成果名称和保存位置；状态类字段用于判断是否已经受理、运行或完成。</p>
+<p>操作步骤：</p>
+<ol class="arabic simple">
+<li><p>进入模型编辑或参数配置页面，核对模型名称、类型和当前代码版本。</p></li>
+<li><p>按页面字段修改学习率、批次、轮次或模型实际公开的参数。</p></li>
+<li><p>保存配置并检查页面是否显示新值。</p></li>
+<li><p>在版本管理中记录本次代码和参数变更，填写可追溯说明。</p></li>
+<li><p>以新版本运行最小验证，确认参数被正确加载。</p></li>
+</ol>
+<p class="figure-caption">图5.105展示了模型设计项目创建入口。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-105" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-105.png" alt="模型设计项目创建入口">
+  <figcaption>图5.105 模型设计项目创建入口</figcaption>
+</figure>
+<p>页面变化与文字步骤一致时，可继续后续操作；如对象、按钮或状态与<a href="#fig-05-105">图5.105</a>不一致，应复核筛选条件、权限和前一步保存结果，避免在错误对象上继续处理。</p>
+<p class="figure-caption">图5.106展示了模型设计项目创建结果。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-106" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-106.png" alt="模型设计项目创建结果">
+  <figcaption>图5.106 模型设计项目创建结果</figcaption>
+</figure>
+<p>此处的完成标志是页面已经接受当前操作并显示可追踪的对象或状态。对长任务还需进入列表、日志或监控页面继续判断，不能只以弹窗关闭作为成功依据。</p>
+<p class="figure-caption">图5.107展示了模型超参数可视化赋值入口。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-107" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-107.png" alt="模型超参数可视化赋值入口">
+  <figcaption>图5.107 模型超参数可视化赋值入口</figcaption>
+</figure>
+<p>确认本步骤后，应保持输入、任务和输出之间的名称关联。需要返回列表时，使用本步骤产生的任务名、时间或结果位置重新定位，避免与同名历史记录混淆。</p>
+<p class="figure-caption">图5.108展示了模型超参数可视化赋值结果。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-108" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-108.png" alt="模型超参数可视化赋值结果">
+  <figcaption>图5.108 模型超参数可视化赋值结果</figcaption>
+</figure>
+<p>完成<a href="#fig-05-108">图5.108</a>所示步骤后，检查当前选择或配置是否仍显示在页面中，并记录任务名称、版本或输出位置。若页面未进入预期状态，先处理当前异常，不要跳过步骤继续提交。</p>
+<p class="figure-caption">图5.109展示了模型代码版本可视化管理入口。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-109" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-109.png" alt="模型代码版本可视化管理入口">
+  <figcaption>图5.109 模型代码版本可视化管理入口</figcaption>
+</figure>
+<p>页面变化与文字步骤一致时，可继续后续操作；如对象、按钮或状态与<a href="#fig-05-109">图5.109</a>不一致，应复核筛选条件、权限和前一步保存结果，避免在错误对象上继续处理。</p>
+<p class="figure-caption">图5.110展示了模型代码版本可视化管理结果。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-110" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-110.png" alt="模型代码版本可视化管理结果">
+  <figcaption>图5.110 模型代码版本可视化管理结果</figcaption>
+</figure>
+<p>此处的完成标志是页面已经接受当前操作并显示可追踪的对象或状态。对长任务还需进入列表、日志或监控页面继续判断，不能只以弹窗关闭作为成功依据。</p>
+<p>完成判据：参数保存后重新打开仍一致；版本记录包含代码、参数和时间信息；运行日志能确认使用了目标版本。</p>
+<p>异常处理：参数超出范围或保存失败时恢复到上一个可用版本；不清楚的参数不得凭经验填写，应查阅项目内算法说明。</p>
+</section>
+<section id="id8">
+<h3>5.4.2.3 归档训练模型<a class="headerlink" href="#id8" title="链接到此标题。"></a></h3>
+<p>功能说明：模型归档用于保存训练产物、代码、参数和说明，为后续发布、模型库登记和复现实验提供依据。</p>
+<p>适用用户：算法开发人员维护模板、代码、依赖环境和超参数。</p>
+<p>入口路径：左侧导航“模型算法开发”→“环境、参数与版本”</p>
+<p>页面布局：开发功能在项目列表、模板配置、在线编辑器、运行输出、环境管理、超参数和模型归档页面之间切换。页面上显示的仓库、分支、环境和版本是复现实验的关键依据。</p>
+<p>操作前提：训练任务已成功完成；模型文件和指标已核对；来源代码和参数版本明确。</p>
+<p>参数与字段：操作“归档训练模型”时，页面字段应按“对象—配置—输出—状态”的顺序核对。对象类字段用于确定项目、任务、数据、模型或成员；配置类字段决定处理方式；输出类字段决定成果名称和保存位置；状态类字段用于判断是否已经受理、运行或完成。</p>
+<p>操作步骤：</p>
+<ol class="arabic simple">
+<li><p>进入模型管理或训练任务导出入口，选择目标训练任务。</p></li>
+<li><p>填写模型名称、版本、用途和页面要求的元数据。</p></li>
+<li><p>关联来源项目、代码版本、训练数据和指标结果。</p></li>
+<li><p>提交归档并等待处理完成。</p></li>
+<li><p>返回模型管理检索新版本，打开详情核对文件和溯源信息。</p></li>
+</ol>
+<p class="figure-caption">图5.111展示了模型封装。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-111" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-111.png" alt="模型封装">
+  <figcaption>图5.111 模型封装</figcaption>
+</figure>
+<p>确认本步骤后，应保持输入、任务和输出之间的名称关联。需要返回列表时，使用本步骤产生的任务名、时间或结果位置重新定位，避免与同名历史记录混淆。</p>
+<p class="figure-caption">图5.112展示了模型发布。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-112" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-112.png" alt="模型发布">
+  <figcaption>图5.112 模型发布</figcaption>
+</figure>
+<p>完成<a href="#fig-05-112">图5.112</a>所示步骤后，检查当前选择或配置是否仍显示在页面中，并记录任务名称、版本或输出位置。若页面未进入预期状态，先处理当前异常，不要跳过步骤继续提交。</p>
+<p class="figure-caption">图5.113展示了训练模型管理。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-113" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-113.png" alt="训练模型管理">
+  <figcaption>图5.113 训练模型管理</figcaption>
+</figure>
+<p>页面变化与文字步骤一致时，可继续后续操作；如对象、按钮或状态与<a href="#fig-05-113">图5.113</a>不一致，应复核筛选条件、权限和前一步保存结果，避免在错误对象上继续处理。</p>
+<p class="figure-caption">图5.114展示了训练模型查询与预览。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-114" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-114.png" alt="训练模型查询与预览">
+  <figcaption>图5.114 训练模型查询与预览</figcaption>
+</figure>
+<p>此处的完成标志是页面已经接受当前操作并显示可追踪的对象或状态。对长任务还需进入列表、日志或监控页面继续判断，不能只以弹窗关闭作为成功依据。</p>
+<p>完成判据：新模型版本可检索，详情中的来源任务、代码版本、参数和模型文件完整。</p>
+<p>异常处理：归档失败时检查产物路径、文件完整性和重名版本；禁止用另一个任务的指标替代当前模型记录。</p>
+<p>操作核对：创建算法模板或项目时，应按页面实际字段填写名称、说明、源代码仓库和运行环境。仓库决定代码来源，环境决定依赖和可用算力，两者应与计划运行的算法匹配。创建前先确认同名项目是否存在，创建后进入详情页核对仓库、分支或版本、环境镜像和项目状态，不能只凭列表出现名称就认为开发环境已可用。</p>
+<p>在线开发：从项目详情进入在线编辑器后，先确认目录树、当前文件和终端所在路径。修改代码前记录当前分支或版本，保存后观察编辑器状态；需要执行时再核对入口脚本、参数文件和输入路径。调试产生的控制台信息、日志和输出文件应与本次运行关联，报错时保留首个有效错误位置和调用栈，避免只截取最后一行而丢失根因。</p>
+<p>环境与镜像：选择或构建运行环境时，应核对基础镜像、框架、依赖和硬件类型。环境构建、保存或提取通常需要后台处理，提交后到任务状态或镜像列表查看进度，不应立即把“已受理”写成“构建完成”。环境共享或权限调整前确认接收对象和使用范围，镜像标签应能够区分基础环境、调试版本和归档版本。</p>
+<p>版本与归档：代码、环境、参数和模型产物需要形成同一条可追溯链。提交代码或保存版本时记录说明，训练或调试完成后记录使用的代码版本、环境版本和关键参数；归档模型时再核对模型文件、名称、版本号及来源任务。若项目页面、GitLab和模型管理中的版本信息不一致，应先确定以哪一个已执行版本为准，再进行发布或复用。</p>
+<p>异常处理与判据：在线编辑器无法打开时，依次检查项目状态、工作空间、资源分配和浏览器会话；代码无法拉取时检查仓库地址、分支和授权；环境启动失败时查看构建或运行日志。项目能够进入编辑器、代码可保存、运行日志可追踪、输出文件存在且模型能够进入归档或训练衔接页面，才可认定开发流程完成。</p>
+</section>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer>
+  <nav class="help-pager" aria-label="相邻页面导航">
+      <a href="chapter-05-03.html" class="help-pager__card help-pager__card--prev" title="上一页：5.3 样本制作与管理" accesskey="p" rel="prev">
+        <span class="help-pager__arrow" aria-hidden="true">←</span>
+        <span class="help-pager__text"><small>上一页</small><strong>5.3 样本制作与管理</strong></span>
+      </a>
+      <a href="chapter-05-05.html" class="help-pager__card help-pager__card--next" title="下一页：5.5 模型训练与运行" accesskey="n" rel="next">
+        <span class="help-pager__text"><small>下一页</small><strong>5.5 模型训练与运行</strong></span>
+        <span class="help-pager__arrow" aria-hidden="true">→</span>
+      </a>
+  </nav>
+  <div class="help-footer">航空信息要素智能解译分系统用户帮助中心</div>
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

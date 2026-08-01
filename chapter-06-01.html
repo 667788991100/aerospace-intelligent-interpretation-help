@@ -1,0 +1,1155 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="zh-CN" data-content_root="./">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>6.1 算法平台 &mdash; 航空信息要素智能解译分系统用户帮助中心</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+      <link rel="stylesheet" type="text/css" href="_static/css/custom.css?v=821b05bb" />
+
+  
+    <link rel="shortcut icon" href="_static/help-center-logo.svg"/>
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=7d86a446"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+      <script src="_static/copybutton.js?v=eef4a3d2"></script>
+      <script src="_static/translations.js?v=540d3cec"></script>
+      <script src="_static/js/custom.js?v=87926f79"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="索引" href="genindex.html" />
+    <link rel="search" title="搜索" href="search.html" />
+    <link rel="next" title="7 模型集成与运行验证" href="chapter-07-overview.html" />
+    <link rel="prev" title="6 解译模型库" href="chapter-06-overview.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="index.html" class="icon icon-home">
+            航空信息要素智能解译分系统用户帮助中心
+              <img src="_static/help-center-logo.svg" class="logo" alt="Logo"/>
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="搜索文档" aria-label="搜索文档" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="导航菜单">
+              <p class="caption" role="heading"><span class="caption-text">用户手册</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="index.html">首页</a></li>
+<li class="toctree-l1"><a class="reference internal" href="document-info.html">文档信息</a></li>
+<li class="toctree-l1"><a class="reference internal" href="getting-started.html">快速开始</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="getting-started.html#id2">开始前检查</a></li>
+<li class="toctree-l2"><a class="reference internal" href="getting-started.html#id3">推荐阅读顺序</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="chapter-01-overview.html">1 引言</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="chapter-01-01.html">1.1 编写目的</a></li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-01-02.html">1.2 背景</a></li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-01-03.html">1.3 术语和定义</a></li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-01-04.html">1.4 参考资料</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="chapter-02-overview.html">2 运行环境要求</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="chapter-02-01.html">2.1 硬件环境</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-02-01.html#id2">2.1.1 服务器资源摘要</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-02-02.html">2.2 支持软件</a></li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-02-03.html">2.3 数据结构</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="chapter-03-overview.html">3 软件配置</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="chapter-03-01.html">3.1 软件安装</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-03-01.html#id2">3.1.1 容器环境与服务启动核查</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-03-02.html">3.2 参数配置</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-03-02.html#id2">3.2.1 盘阵挂载与访问核查</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="chapter-04-overview.html">4 软件综述</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="chapter-04-01.html">4.1 系统功能组成</a></li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-04-02.html">4.2 系统功能导航说明</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="chapter-05-overview.html">5 系统功能操作说明</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="chapter-05-01.html">5.1 系统入口与主界面</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-01.html#id2">5.1.1 登录系统并确认主界面</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-05-02.html">5.2 数据管理</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-02.html#id2">5.2.1 资源浏览器</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-02.html#id3">5.2.1.1 浏览数据卷、目录和文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-02.html#id4">5.2.1.2 检索并查看解译成果</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-02.html#id5">5.2.1.3 执行成果入库</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-02.html#id6">5.2.2 数据上传、刷新与影像处理</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-02.html#id7">5.2.2.1 上传数据并检查结果</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-02.html#id8">5.2.2.2 刷新目录与页面缓存</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-02.html#id9">5.2.2.3 构建影像金字塔</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-02.html#id10">5.2.2.4 执行几何校正</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-02.html#id11">5.2.2.5 执行投影变换</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-02.html#id12">5.2.2.6 执行虚拟投影变换</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-05-03.html">5.3 样本制作与管理</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-03.html#id2">5.3.1 样本任务与方案</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-03.html#id3">5.3.1.1 创建并分配样本任务</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-03.html#id4">5.3.1.2 维护样本分类方案</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-03.html#id5">5.3.2 样本标注与质检</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-03.html#id6">5.3.2.1 执行点、线和面标注</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-03.html#id7">5.3.2.2 执行样本质量检查</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-03.html#id8">5.3.3 样本增广、入库与输出</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-03.html#id9">5.3.3.1 创建样本增广任务</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-03.html#id10">5.3.3.2 管理、切分并输出样本瓦片</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-05-04.html">5.4 模型算法开发</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-04.html#id2">5.4.1 在线代码开发与调试</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-04.html#id3">5.4.1.1 选择源程序并进入在线编辑器</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-04.html#id4">5.4.1.2 运行代码并定位错误</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-04.html#id5">5.4.2 环境、参数与版本</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-04.html#id6">5.4.2.1 维护开发环境和镜像</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-04.html#id7">5.4.2.2 配置超参数并管理代码版本</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-04.html#id8">5.4.2.3 归档训练模型</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-05-05.html">5.5 模型训练与运行</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-05.html#id2">5.5.1 训练任务配置与调度</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-05.html#id3">5.5.1.1 创建训练任务</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-05.html#id4">5.5.1.2 查看任务状态和详情</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-05.html#id5">5.5.2 日志、监控与精度验证</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-05.html#id6">5.5.2.1 查看训练日志和资源监控</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-05.html#id7">5.5.2.2 查看训练精度和参数</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-05.html#id8">5.5.3 模型封装、发布与判识预测</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-05.html#id9">5.5.3.1 封装并发布模型</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-05.html#id10">5.5.3.2 创建大幅影像推理任务</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-05.html#id11">5.5.3.3 处理、导出和优化预测成果</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-05.html#id12">5.5.3.4 验证预测精度并抽检成果</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-05-06.html">5.6 可视化工作流</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-06.html#id2">5.6.1 流程设计</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-06.html#id3">5.6.1.1 创建工作流并连接节点</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-06.html#id4">5.6.1.2 添加并配置算法工具箱节点</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-06.html#id5">5.6.2 启动工作流并查看日志</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-05-07.html">5.7 航空遥感智能体</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-07.html#id2">5.7.1 知识问答与数据检索</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-07.html#id3">5.7.1.1 进行专业知识问答和澄清</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-07.html#id4">5.7.1.2 检索时空数据</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-07.html#id5">5.7.2 受控执行与辅助决策</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-07.html#id6">5.7.2.1 核对自动填参与受控执行</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-07.html#id7">5.7.2.2 规划并跟踪智能体任务</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-07.html#id8">5.7.2.3 使用诊断树处理任务异常</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-07.html#id9">5.7.2.4 创建多方案辅助决策</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-07.html#id10">5.7.3 生成并复核智能报告</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-05-08.html">5.8 研发协同管理</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-08.html#id2">5.8.1 申请、审核并进入工作空间</a></li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-08.html#harborgitlab">5.8.2 Harbor、GitLab与知识库</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-08.html#harbor">5.8.2.1 浏览Harbor镜像仓库</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-08.html#gitlab">5.8.2.2 使用GitLab管理源代码</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-08.html#ragflow">5.8.2.3 使用RAGFlow创建和维护知识库文档</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-05-09.html">5.9 系统管理</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-09.html#id2">5.9.1 用户、角色与审计</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-09.html#id3">5.9.1.1 创建和维护用户</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-09.html#id4">5.9.1.2 配置角色权限并核验</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-09.html#id5">5.9.1.3 查看资源与审计信息</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1 current"><a class="reference internal" href="chapter-06-overview.html">6 解译模型库</a><ul class="current">
+<li class="toctree-l2 current"><a class="current reference internal" href="#">6.1 算法平台</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#id2">6.1.1 系统模型</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#id3">6.1.2 常用工具</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="chapter-07-overview.html">7 模型集成与运行验证</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="chapter-07-01.html">7.1 功能概述</a></li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-07-02.html">7.2 集成前准备</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-02.html#id2">7.2.1 计算节点与运行环境</a></li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-02.html#id3">7.2.2 文件、权限与服务检查</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-07-03.html">7.3 模型文件与资源准备</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-03.html#id2">7.3.1 准备模型交付件</a></li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-03.html#gpuonnx">7.3.2 在GPU节点导出ONNX</a></li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-03.html#npuom">7.3.3 在NPU节点转换OM</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-07-04.html">7.4 模型接入与参数配置</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-04.html#id2">7.4.1 配置平台环境变量</a></li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-04.html#id3">7.4.2 核对输入、输出与模型解析</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-07-05.html">7.5 模型部署与服务启动</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-05.html#om">7.5.1 执行OM单图验证</a></li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-05.html#npu">7.5.2 构建并启动NPU容器</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-07-06.html">7.6 集成问题处理与配置修正</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-06.html#id2">7.6.1 输出目录配置冲突</a></li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-06.html#id3">7.6.2 模型、输入或形状不匹配</a></li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-06.html#kafka">7.6.3 Kafka上报异常</a></li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-06.html#id4">7.6.4 批量任务部分失败</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-07-07.html">7.7 运行与推理验证</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-07.html#id2">7.7.1 执行最小任务</a></li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-07.html#id3">7.7.2 执行小批量与异常验证</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-07-08.html">7.8 常见问题与注意事项</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="chapter-08-overview.html">8 运行故障后的恢复过程</a></li>
+<li class="toctree-l1"><a class="reference internal" href="appendix-overview.html">附录：常见问题解答</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="移动版导航菜单" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">航空信息要素智能解译分系统用户帮助中心</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content style-external-links">
+          <div role="navigation" aria-label="页面导航">
+  <ul class="wy-breadcrumbs">
+      <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="chapter-06-overview.html">6 解译模型库</a></li>
+      <li class="breadcrumb-item active">6.1 算法平台</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <blockquote>
+<div><p>所属章节：<a class="reference internal" href="chapter-06-overview.html"><span class="std std-doc">6 解译模型库</span></a></p>
+</div></blockquote>
+<section id="id1">
+<h1>6.1 算法平台<a class="headerlink" href="#id1" title="链接到此标题。"></a></h1>
+<p>算法平台浏览与调用</p>
+<p>功能说明：解译模型库集中展示已登记的算法模型。用户可按名称、类型或页面提供的条件筛选，并查看版本、用途和调用信息。</p>
+<p>适用用户：模型管理员负责注册、分类、版本和权限，算法人员上传或维护原子算法，业务用户按权限检索和调用，不应直接修改正在被任务使用的模型版本。</p>
+<p>入口路径：左侧导航“解译模型库”→“算法平台”</p>
+<p>页面布局：模型库以列表、分类筛选、模型详情和注册表单组织内容。浏览时重点核对模型名称、任务类型、适用数据、版本、状态和调用权限。</p>
+<p>操作前提：模型已完成登记或发布；当前账号具有模型查看权限。</p>
+<p>参数与字段：操作“浏览并筛选解译模型”时，页面字段应按“对象—配置—输出—状态”的顺序核对。对象类字段用于确定项目、任务、数据、模型或成员；配置类字段决定处理方式；输出类字段决定成果名称和保存位置；状态类字段用于判断是否已经受理、运行或完成。</p>
+<p>操作步骤：</p>
+<ol class="arabic simple">
+<li><p>展开“解译模型库”，进入算法平台。</p></li>
+<li><p>浏览模型卡片或列表，使用名称、类别等条件缩小范围。</p></li>
+<li><p>打开目标模型详情，核对版本、适用数据、输入输出和共享状态。</p></li>
+<li><p>需要调用时记录模型版本，并从预测、训练或工作流中的正式入口选择该模型。</p></li>
+<li><p>调用后将任务和结果与模型版本关联保存。</p></li>
+</ol>
+<p class="figure-caption">图6.1展示了解译模型库入口。请先核对左侧菜单和当前模块名称，确认进入正确功能后再继续后续操作。</p>
+<figure id="fig-06-001" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-001.png" alt="解译模型库入口">
+  <figcaption>图6.1 解译模型库入口</figcaption>
+</figure>
+<p>此处的完成标志是页面已经接受当前操作并显示可追踪的对象或状态。对长任务还需进入列表、日志或监控页面继续判断，不能只以弹窗关闭作为成功依据。</p>
+<p class="figure-caption">图6.2展示了模型权限管理入口。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-06-002" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-002.png" alt="模型权限管理入口">
+  <figcaption>图6.2 模型权限管理入口</figcaption>
+</figure>
+<p>确认本步骤后，应保持输入、任务和输出之间的名称关联。需要返回列表时，使用本步骤产生的任务名、时间或结果位置重新定位，避免与同名历史记录混淆。</p>
+<p class="figure-caption">图6.3展示了模型权限管理结果。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-06-003" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-003.png" alt="模型权限管理结果">
+  <figcaption>图6.3 模型权限管理结果</figcaption>
+</figure>
+<p>完成<a href="#fig-06-003">图6.3</a>所示步骤后，检查当前选择或配置是否仍显示在页面中，并记录任务名称、版本或输出位置。若页面未进入预期状态，先处理当前异常，不要跳过步骤继续提交。</p>
+<p class="figure-caption">图6.4展示了模型调用统计入口。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-06-004" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-004.png" alt="模型调用统计入口">
+  <figcaption>图6.4 模型调用统计入口</figcaption>
+</figure>
+<p>页面变化与文字步骤一致时，可继续后续操作；如对象、按钮或状态与<a href="#fig-06-004">图6.4</a>不一致，应复核筛选条件、权限和前一步保存结果，避免在错误对象上继续处理。</p>
+<p class="figure-caption">图6.5展示了模型调用统计结果。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-06-005" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-005.png" alt="模型调用统计结果">
+  <figcaption>图6.5 模型调用统计结果</figcaption>
+</figure>
+<p>此处的完成标志是页面已经接受当前操作并显示可追踪的对象或状态。对长任务还需进入列表、日志或监控页面继续判断，不能只以弹窗关闭作为成功依据。</p>
+<p class="figure-caption">图6.6展示了原子算法调用。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-06-006" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-006.png" alt="原子算法调用">
+  <figcaption>图6.6 原子算法调用</figcaption>
+</figure>
+<p>确认本步骤后，应保持输入、任务和输出之间的名称关联。需要返回列表时，使用本步骤产生的任务名、时间或结果位置重新定位，避免与同名历史记录混淆。</p>
+<p class="figure-caption">图6.7展示了原子算法删除。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-06-007" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-007.png" alt="原子算法删除">
+  <figcaption>图6.7 原子算法删除</figcaption>
+</figure>
+<p>完成<a href="#fig-06-007">图6.7</a>所示步骤后，检查当前选择或配置是否仍显示在页面中，并记录任务名称、版本或输出位置。若页面未进入预期状态，先处理当前异常，不要跳过步骤继续提交。</p>
+<p>完成判据：目标模型可被检索，详情信息完整；业务任务中选择的名称和版本与模型库一致。</p>
+<p>异常处理：模型不可见时核对筛选条件和权限；多个同名版本时按版本与发布时间选择，不凭名称猜测。</p>
+<p>算法条目维护</p>
+<p>功能说明：原子算法是可被工作流或业务任务调用的基础处理单元。上传时需要填写接口、环境、参数和版本等页面要求的信息。</p>
+<p>适用用户：模型管理员负责注册、分类、版本和权限，算法人员上传或维护原子算法，业务用户按权限检索和调用，不应直接修改正在被任务使用的模型版本。</p>
+<p>入口路径：左侧导航“解译模型库”→“算法平台”</p>
+<p>页面布局：模型库以列表、分类筛选、模型详情和注册表单组织内容。浏览时重点核对模型名称、任务类型、适用数据、版本、状态和调用权限。</p>
+<p>操作前提：算法包和说明已准备；运行环境可用；输入输出接口经过最小验证。</p>
+<p>参数与字段：操作“上传和查询原子算法”时，页面字段应按“对象—配置—输出—状态”的顺序核对。对象类字段用于确定项目、任务、数据、模型或成员；配置类字段决定处理方式；输出类字段决定成果名称和保存位置；状态类字段用于判断是否已经受理、运行或完成。</p>
+<p>操作步骤：</p>
+<ol class="arabic simple">
+<li><p>进入原子算法管理，单击上传或注册入口。</p></li>
+<li><p>填写名称、版本、算法类型、说明和页面要求的参数。</p></li>
+<li><p>关联算法文件或仓库、运行环境及输入输出定义。</p></li>
+<li><p>提交后返回列表，按名称检索并打开详情。</p></li>
+<li><p>在受控测试任务中调用一次，核对参数、日志和输出。</p></li>
+</ol>
+<p class="figure-caption">图6.8展示了原子算法查询。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-06-008" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-008.png" alt="原子算法查询">
+  <figcaption>图6.8 原子算法查询</figcaption>
+</figure>
+<p>页面变化与文字步骤一致时，可继续后续操作；如对象、按钮或状态与<a href="#fig-06-008">图6.8</a>不一致，应复核筛选条件、权限和前一步保存结果，避免在错误对象上继续处理。</p>
+<p class="figure-caption">图6.9展示了原子算法上传入口。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-06-009" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-009.png" alt="原子算法上传入口">
+  <figcaption>图6.9 原子算法上传入口</figcaption>
+</figure>
+<p>此处的完成标志是页面已经接受当前操作并显示可追踪的对象或状态。对长任务还需进入列表、日志或监控页面继续判断，不能只以弹窗关闭作为成功依据。</p>
+<p class="figure-caption">图6.10展示了原子算法上传对象选择。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-06-010" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-010.png" alt="原子算法上传对象选择">
+  <figcaption>图6.10 原子算法上传对象选择</figcaption>
+</figure>
+<p>确认本步骤后，应保持输入、任务和输出之间的名称关联。需要返回列表时，使用本步骤产生的任务名、时间或结果位置重新定位，避免与同名历史记录混淆。</p>
+<p class="figure-caption">图6.11展示了原子算法上传执行状态。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-06-011" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-011.png" alt="原子算法上传执行状态">
+  <figcaption>图6.11 原子算法上传执行状态</figcaption>
+</figure>
+<p>完成<a href="#fig-06-011">图6.11</a>所示步骤后，检查当前选择或配置是否仍显示在页面中，并记录任务名称、版本或输出位置。若页面未进入预期状态，先处理当前异常，不要跳过步骤继续提交。</p>
+<p class="figure-caption">图6.12展示了原子算法上传结果确认。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-06-012" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-012.png" alt="原子算法上传结果确认">
+  <figcaption>图6.12 原子算法上传结果确认</figcaption>
+</figure>
+<p>页面变化与文字步骤一致时，可继续后续操作；如对象、按钮或状态与<a href="#fig-06-012">图6.12</a>不一致，应复核筛选条件、权限和前一步保存结果，避免在错误对象上继续处理。</p>
+<p class="figure-caption">图6.13展示了原子算法版本管理入口。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-06-013" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-013.png" alt="原子算法版本管理入口">
+  <figcaption>图6.13 原子算法版本管理入口</figcaption>
+</figure>
+<p>此处的完成标志是页面已经接受当前操作并显示可追踪的对象或状态。对长任务还需进入列表、日志或监控页面继续判断，不能只以弹窗关闭作为成功依据。</p>
+<p class="figure-caption">图6.14展示了原子算法版本管理结果。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-06-014" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-014.png" alt="原子算法版本管理结果">
+  <figcaption>图6.14 原子算法版本管理结果</figcaption>
+</figure>
+<p>确认本步骤后，应保持输入、任务和输出之间的名称关联。需要返回列表时，使用本步骤产生的任务名、时间或结果位置重新定位，避免与同名历史记录混淆。</p>
+<p>完成判据：算法记录创建成功，列表和详情一致；最小调用能够完成且输出类型符合接口定义。</p>
+<p>异常处理：上传失败时检查包格式、接口定义、环境和版本冲突；删除或替换已被工作流引用的算法前应核对依赖。</p>
+<p>操作核对：模型库用于集中浏览、筛选和调用模型或原子算法。进入列表后，应使用名称、类型、任务或其他可见条件缩小范围，再打开详情核对版本、来源、适用对象、文件或接口信息和权限。模型卡片或列表中的名称只能作为入口，不能代替详情页中的版本与状态确认。</p>
+<p>模型使用：从模型详情发起调用、注册或关联时，应先确认当前用户具有相应权限，并核对目标项目、任务或工作流。若同一模型存在多个版本，应记录实际选用版本，避免只记录模型名称。调用次数或统计信息用于了解使用情况，不代表模型精度或适用范围；精度结论仍应以训练验证或判识分析结果为准。</p>
+<p>原子算法：上传原子算法时应按页面字段准备文件、名称、版本和说明，提交后查看上传或处理状态。版本管理、删除或权限调整会影响工作流和其他用户，执行前应确认是否存在引用。删除后应在列表中复核记录是否消失；处理失败时依据提示检查文件完整性、格式、版本冲突和权限。</p>
+<p>跨模块衔接：模型库中的模型可被训练、判识或工作流选择，原子算法可作为工作流节点或其他算法能力使用。建立关联后应从下游选择器反向确认目标条目可见，并核对版本一致。模型文件、代码、镜像和说明分别由不同模块管理时，应在模型详情或版本记录中保留关联信息，避免无法复现。</p>
+<p>完成判据：目标模型或算法能够按条件检索、详情可打开、版本和权限清楚、下游模块可选择且调用记录可追踪，才可认定模型库登记或发布完成。若只有列表记录但详情缺失、版本状态异常或下游不可见，应继续检查处理状态和授权。</p>
+<section id="id2">
+<h2>6.1.1 系统模型<a class="headerlink" href="#id2" title="链接到此标题。"></a></h2>
+<p>系统模型分支用于查看平台已登记的模型条目及其工具箱配置。本批资料共包含33张系统模型参数定义截图，见<a href="#fig-06-015">图6.15</a>～<a href="#fig-06-047">图6.47</a>。模型名称、工具箱类型、运行镜像或模型、输入字段和资源字段均以平台当前页面为准；<a href="#fig-06-015">图6.15</a>～<a href="#fig-06-047">图6.47</a>未展示的输出格式、精度和运行性能不在本节作推断。</p>
+<p>使用时先在算法平台定位目标模型，打开编辑工具箱并进入“参数定义”页，依次核对模型或镜像、输入数据、类别或阈值字段以及资源套餐。保存配置后返回列表再次核对条目。正式执行任务应通过平台当前提供的训练、判识预测或工作流入口完成。</p>
+<p id="table-06-001" class="table-caption">表6.1 系统模型功能概览</p>
+<div class="table-wrapper">
+<table class="docx-table">
+<tr><th>序号</th><th>模型名称</th><th>主要解译对象</th><th>主要功能</th><th>典型输出</th></tr>
+<tr><td>1</td><td>百宝箱</td><td>提示词驱动的扩展任务</td><td>页面提供输入提示词和输入数据字段，用于配置百宝箱条目的任务描述与数据对象</td><td>任务解译结果（具体类型以运行页面为准）</td></tr>
+<tr><td>2</td><td>高分影像智能风力发电机提取</td><td>风力发电机</td><td>面向高分影像中的风力发电机目标配置解译任务</td><td>任务解译结果（具体类型以运行页面为准）</td></tr>
+<tr><td>3</td><td>高分影像智能车辆提取</td><td>车辆</td><td>面向高分影像中的车辆目标配置解译任务</td><td>任务解译结果（具体类型以运行页面为准）</td></tr>
+<tr><td>4</td><td>智能海岸线提取</td><td>海岸线</td><td>用于配置海岸线提取任务；参数定义页同时给出绿波段、近红外波段和保留曲线数量等字段</td><td>任务解译结果（具体类型以运行页面为准）</td></tr>
+<tr><td>5</td><td>高分影像智能耕地提取</td><td>耕地</td><td>面向高分影像中的耕地对象配置解译任务</td><td>任务解译结果（具体类型以运行页面为准）</td></tr>
+<tr><td>6</td><td>高分影像智能桥梁提取</td><td>桥梁</td><td>面向高分影像中的桥梁目标配置解译任务</td><td>任务解译结果（具体类型以运行页面为准）</td></tr>
+<tr><td>7</td><td>高分影像智能光伏提取（配置一）</td><td>光伏设施</td><td>页面标题显示为高分影像智能光伏提取，本项用于记录该模型的一组工具箱配置</td><td>任务解译结果（具体类型以运行页面为准）</td></tr>
+<tr><td>8</td><td>高分影像智能道路提取</td><td>道路</td><td>面向高分影像中的道路对象配置解译任务</td><td>任务解译结果（具体类型以运行页面为准）</td></tr>
+<tr><td>9</td><td>高分影像智能彩钢房提取</td><td>彩钢房</td><td>面向高分影像中的彩钢房对象配置解译任务</td><td>任务解译结果（具体类型以运行页面为准）</td></tr>
+<tr><td>10</td><td>高分影像智能滩涂提取</td><td>滩涂</td><td>面向高分影像中的滩涂对象配置解译任务</td><td>任务解译结果（具体类型以运行页面为准）</td></tr>
+<tr><td>11</td><td>高分影像智能林地提取</td><td>林地</td><td>面向高分影像中的林地对象配置解译任务</td><td>任务解译结果（具体类型以运行页面为准）</td></tr>
+<tr><td>12</td><td>储油罐测试</td><td>储油罐</td><td>页面以“训练模型预测”类型配置储油罐相关预测任务</td><td>任务解译结果（具体类型以运行页面为准）</td></tr>
+<tr><td>13</td><td>高分影像智能水产养殖提取</td><td>水产养殖区域</td><td>面向高分影像中的水产养殖相关区域配置解译任务</td><td>任务解译结果（具体类型以运行页面为准）</td></tr>
+<tr><td>14</td><td>高分影像智能海冰提取</td><td>海冰</td><td>面向遥感影像中的海冰对象配置解译任务</td><td>任务解译结果（具体类型以运行页面为准）</td></tr>
+<tr><td>15</td><td>高分影像智能蔬菜大棚提取</td><td>蔬菜大棚</td><td>面向高分影像中的蔬菜大棚对象配置解译任务</td><td>任务解译结果（具体类型以运行页面为准）</td></tr>
+<tr><td>16</td><td>高分影像智能高压线塔提取</td><td>高压线塔</td><td>面向高分影像中的高压线塔目标配置解译任务</td><td>任务解译结果（具体类型以运行页面为准）</td></tr>
+<tr><td>17</td><td>高分影像智能高尔夫球场提取</td><td>高尔夫球场</td><td>面向高分影像中的高尔夫球场目标配置解译任务</td><td>任务解译结果（具体类型以运行页面为准）</td></tr>
+<tr><td>18</td><td>高分影像智能灯杆提取</td><td>灯杆</td><td>面向高分影像中的灯杆目标配置解译任务</td><td>任务解译结果（具体类型以运行页面为准）</td></tr>
+<tr><td>19</td><td>高分影像智能储油罐提取</td><td>储油罐</td><td>面向高分影像中的储油罐目标配置解译任务</td><td>任务解译结果（具体类型以运行页面为准）</td></tr>
+<tr><td>20</td><td>高分影像智能舰船提取</td><td>舰船</td><td>面向高分影像中的舰船目标配置解译任务</td><td>任务解译结果（具体类型以运行页面为准）</td></tr>
+<tr><td>21</td><td>高分影像智能溢油提取</td><td>溢油区域</td><td>面向遥感影像中的溢油区域配置解译任务</td><td>任务解译结果（具体类型以运行页面为准）</td></tr>
+<tr><td>22</td><td>高分影像智能井盖提取</td><td>井盖</td><td>面向高分影像中的井盖目标配置解译任务</td><td>任务解译结果（具体类型以运行页面为准）</td></tr>
+<tr><td>23</td><td>高分影像智能建筑工地提取</td><td>建筑工地</td><td>面向高分影像中的建筑工地区域配置解译任务</td><td>任务解译结果（具体类型以运行页面为准）</td></tr>
+<tr><td>24</td><td>高分影像智能火点提取</td><td>火点</td><td>面向遥感影像中的火点配置解译任务；参数定义页给出类别和火点相关阈值字段</td><td>任务解译结果（具体类型以运行页面为准）</td></tr>
+<tr><td>25</td><td>高分影像智能水体提取</td><td>水体</td><td>面向高分影像中的水体对象配置解译任务</td><td>任务解译结果（具体类型以运行页面为准）</td></tr>
+<tr><td>26</td><td>土壤含水率</td><td>土壤含水率</td><td>参数定义页用于配置土壤含水率分析所需的双通道输入及相关计算字段</td><td>任务解译结果（具体类型以运行页面为准）</td></tr>
+<tr><td>27</td><td>高分影像智能光伏提取（配置二）</td><td>光伏设施（名称待核）</td><td>页面标题仍显示为高分影像智能光伏提取，但参数页的类别默认值显示为construction site</td><td>任务解译结果（具体类型以运行页面为准）</td></tr>
+<tr><td>28</td><td>开集sam3分类</td><td>开放类别分类对象</td><td>页面用于配置开集sam3分类条目的输入数据、类别和运行资源</td><td>任务解译结果（具体类型以运行页面为准）</td></tr>
+<tr><td>29</td><td>土地利用分类</td><td>土地利用类别</td><td>面向遥感影像中的土地利用类别配置分类任务</td><td>任务解译结果（具体类型以运行页面为准）</td></tr>
+<tr><td>30</td><td>高分影像智能固化池提取</td><td>固化池</td><td>面向高分影像中的固化池目标配置解译任务</td><td>任务解译结果（具体类型以运行页面为准）</td></tr>
+<tr><td>31</td><td>高分影像通用目标提取</td><td>通用目标</td><td>用于配置高分影像通用目标提取任务，页面提供目标检测类别及阈值字段</td><td>任务解译结果（具体类型以运行页面为准）</td></tr>
+<tr><td>32</td><td>水质分析</td><td>水质相关指标</td><td>参数定义页用于配置水质分析任务，并显示波段顺序、缩放值、分辨率和计算资源字段</td><td>任务解译结果（具体类型以运行页面为准）</td></tr>
+<tr><td>33</td><td>高分影像智能房屋提取</td><td>房屋</td><td>面向高分影像中的房屋对象配置解译任务</td><td>任务解译结果（具体类型以运行页面为准）</td></tr>
+</table>
+</div>
+<ul class="simple">
+<li><p>（1）百宝箱</p></li>
+</ul>
+<p>功能定位：百宝箱是“解译模型库—算法平台”中的一个系统模型条目。现有界面表明，该条目采用Docker封装方式，并通过参数定义组织任务所需的资源、提示词和输入数据。百宝箱用于配置已经登记在平台中的工具能力及其输入条件，不应据此理解为平台能够根据任意提示词自动开发、注册或运行系统中不存在的新工具。</p>
+<p>适用场景：当用户需要为已登记的百宝箱任务补充任务描述、指定输入数据目录并选择运行资源时，可进入该条目的编辑工具箱进行配置。当前资料能够确认的操作范围是查看和维护百宝箱的工具箱配置；实际可执行的业务能力、输出类型及结果保存位置，仍由已登记镜像、入口命令和实际任务运行页面决定。</p>
+<p>适用用户：该功能适用于具有解译模型库或算法平台相应查看、编辑权限的用户。普通使用人员在仅需调用既有配置时，应优先核对条目状态和参数，不随意修改镜像、入口命令或系统参数；承担模型维护工作的用户可在确认变更依据和影响范围后进行编辑。</p>
+<p>功能入口：登录系统后，依次进入“解译模型库”“算法平台”，在系统模型列表中定位“百宝箱”条目，打开“编辑工具箱 百宝箱”窗口。进入后应先确认窗口标题确为“百宝箱”，避免将其他系统模型的参数误认为百宝箱参数。</p>
+<p>界面组成：编辑窗口上部显示工具箱类型、镜像选择区域和入口命令等基础运行信息；中部提供“基本信息”“参数定义”“启动脚本”“工作流配置”页签；参数定义页左侧为参数表格，右侧为当前参数的属性编辑区；窗口底部提供“导入”“导出”“删除”“保存”和“取消”等操作按钮。<a href="#fig-06-015">图6.15</a>中的“参数定义”页处于选中状态。</p>
+<p>参数表格：参数定义页可见“名称、代码、类型、数据类型、输入类型、默认值、描述、允许引用、删除”等列。用户应以参数名称和代码共同确认参数身份，不能只根据所在行的位置判断。右侧显示“没有数据”“没有属性可编辑”时，表示当前没有可供右侧面板编辑的选中数据，不应直接判断为系统运行失败。</p>
+<p>主要参数：资源套餐对应代码SYS_RESOURCE，界面将其数据类型显示为长整数，并通过资源选择方式指定程序运行占用的CPU、GPU、内存及GPU类型等资源；输入提示词对应代码AGENT_PROMPT，数据类型为字符串，输入方式为多行文本编辑；输入数据对应代码DATA_INPUT_DIR1，数据类型为字符串，输入方式为文件目录选择。<a href="#fig-06-015">图6.15</a>中这三项的“允许引用”均显示为N，使用时应以当前页面实际值为准。</p>
+<p>操作前提：执行配置前，应确认当前账号能够访问算法平台并打开百宝箱编辑窗口，百宝箱条目及其Docker镜像已经登记，入口命令已有可用配置；同时准备好本次任务需要描述的内容、平台可访问的输入数据目录以及可分配的资源套餐。资料未给出输入文件扩展名、目录层级或数据规模限制，因此不得仅凭本节推断具体格式要求。</p>
+<p>操作步骤如下。</p>
+<p>步骤1：进入百宝箱。登录系统后，展开“解译模型库”，进入“算法平台”，在系统模型列表中找到“百宝箱”，打开其编辑工具箱。窗口打开后，核对标题、工具箱类型和当前条目名称，确认没有进入其他模型。</p>
+<p>步骤2：核对基础运行信息。在编辑窗口上部查看工具箱类型，<a href="#fig-06-015">图6.15</a>显示为“Docker封装”；同时核对镜像选择区域和入口命令是否已有内容。只有在具有明确变更依据时才修改这些基础信息，避免因镜像或入口命令不匹配导致后续任务无法启动。</p>
+<p>步骤3：进入参数定义。单击“参数定义”页签，检查参数表中是否包含资源套餐、输入提示词和输入数据三项，并分别核对代码SYS_RESOURCE、AGENT_PROMPT和DATA_INPUT_DIR1。若名称与代码不一致，应先停止修改并向模型维护人员确认。</p>
+<p>步骤4：选择资源套餐。定位“资源套餐（SYS_RESOURCE）”，按页面提供的资源选择方式选择可用资源。选择时结合任务规模和当前资源可用情况进行判断；<a href="#fig-06-015">图6.15</a>能够确认资源项涉及CPU、GPU、内存及GPU类型，但未给出具体套餐名称、数量或配额，实际选择以系统当前可用项为准。</p>
+<p>步骤5：填写输入提示词。定位“输入提示词（AGENT_PROMPT）”，在多行文本编辑区域填写本次任务的明确描述。提示词应围绕已登记的百宝箱能力说明处理对象和任务要求，不使用提示词要求系统执行未经登记、未经验证的工具能力。</p>
+<p>步骤6：选择输入数据。定位“输入数据（DATA_INPUT_DIR1）”，通过文件目录选择方式指定平台可访问的数据目录。选择后再次核对目录是否属于本次任务，避免误选其他项目或历史任务的数据；页面没有给出具体文件格式时，应结合实际任务说明或数据准备要求确认。</p>
+<p>步骤7：复核参数关系。提交前逐行检查参数名称、代码、数据类型、输入类型和当前取值，重点确认资源、提示词和输入目录指向同一项任务。对于“允许引用”列和右侧属性区，只按照页面实际状态处理，不擅自改变<a href="#fig-06-015">图6.15</a>未说明的引用规则或属性。</p>
+<p>步骤8：保存或取消。确认配置无误后单击“保存”；不需要保留本次修改时单击“取消”。保存属于对工具箱配置的变更操作，执行前应确认不会覆盖仍被其他任务使用的有效配置。当前资料没有给出保存确认弹窗或版本回退机制，不能据此承诺自动保留历史版本。</p>
+<p>步骤9：核对保存结果。保存后重新进入百宝箱编辑窗口，查看资源套餐、输入提示词和输入数据是否按预期回显。能够重新打开条目并看到一致配置，可作为本次配置完成的直接核对依据；若字段未回显，应先检查是否实际单击了保存、当前账号是否具有编辑权限以及页面是否出现提示信息。</p>
+<p>步骤10：进入后续调用。需要运行任务时，应从系统中实际提供的调用入口选择已登记的百宝箱能力，并在任务页面继续查看运行状态和结果。当前百宝箱配置<a href="#fig-06-015">图6.15</a>没有展示任务提交、运行日志、结果预览或结果下载页面，因此本节不对输出文件名、输出格式、保存路径、处理精度或处理时长作未经验证的说明。</p>
+<p>主要按钮说明：“添加参数”用于进入新增参数的配置过程，“系统参数”用于查看或选择系统提供的参数；“选择”用于在基础运行信息区域选择相应对象；“保存”和“取消”分别用于保留或放弃当前编辑。“导入”“导出”和“删除”按钮在页面中可见，但现有资料未给出其文件格式、作用范围和确认机制，使用前应核对当前对象并谨慎操作，尤其不得在有任务引用时直接删除有效配置。</p>
+<p>操作结果与完成判据：百宝箱配置完成后，条目应能够正常打开，参数定义页应显示资源套餐、输入提示词和输入数据，保存后的值应与本次配置一致。只有在后续实际任务页面出现可识别的运行状态和结果时，才能判断业务任务已经执行完成；仅保存工具箱配置不等同于推理任务已经运行。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：一是镜像、入口命令和参数代码共同决定工具箱能否按既有方式工作，未经确认不要随意改动；二是输入目录应为平台可访问位置，不能以本地计算机路径代替系统侧目录；三是资源套餐是否可选取决于当前资源配置和权限；四是删除、导入和导出可能影响已有配置，资料不足时应由维护人员确认后操作；五是不得将百宝箱描述为能够自动生成任意新算法或任意新工具。</p>
+</div>
+<p>常见异常与处理：无法进入条目时，先核对账号权限和百宝箱是否仍在系统模型列表；镜像或入口信息为空时，停止提交并联系模型维护人员核对登记信息；资源套餐无可选项时，检查当前可用资源或联系资源管理人员；输入目录无法选择时，核对目录是否已准备且当前账号具有访问权限；保存后未回显时，重新打开条目并查看页面提示，仍不一致时保留现场信息后交由维护人员处理。</p>
+<p>百宝箱的参数定义页面如<a href="#fig-06-015">图6.15</a>所示。图中能够确认的是Docker封装方式、基础运行信息区域、四个页签、三项参数及底部操作按钮；图中未展示的输入格式、输出结果和运行指标不作为本手册的确定性说明。</p>
+<figure id="fig-06-015" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-015.png" alt="百宝箱模型配置界面">
+  <figcaption>图6.15 百宝箱模型配置界面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（2）高分影像智能风力发电机提取</p></li>
+</ul>
+<p>功能说明：面向高分影像中的风力发电机目标配置解译任务。</p>
+<p>典型应用：风力发电机目标提取。该示例用于说明可选业务方向，不代表已经形成特定测试结论。</p>
+<p>操作说明：在“解译模型库”中进入“算法平台”，定位“高分影像智能风力发电机提取”条目并打开编辑工具箱。进入“参数定义”页，核对输入数据（DATA_INPUT_DIR1）和资源套餐（SYS_RESOURCE）。需要修改时按页面字段填写或选择，完成后单击“保存”；不保存修改时单击“取消”。</p>
+<p>输出说明：<a href="#fig-06-016">图6.16</a>未展示独立输出字段或结果页面，输出名称、保存位置和结果类型应以实际任务运行页面及模型当前配置为准。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：输入对象应与模型名称和类别配置一致；提交前核对数据选择和资源套餐，保存后重新打开条目确认配置已经回显。</p>
+</div>
+<p>该模型的参数定义页面如<a href="#fig-06-016">图6.16</a>所示。图中字段用于确认当前可配置项，不应据此推断截图未显示的精度、速度或文件格式。</p>
+<figure id="fig-06-016" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-016.png" alt="高分影像智能风力发电机提取模型配置界面">
+  <figcaption>图6.16 高分影像智能风力发电机提取模型配置界面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（3）高分影像智能车辆提取</p></li>
+</ul>
+<p>功能说明：面向高分影像中的车辆目标配置解译任务。</p>
+<p>典型应用：车辆目标提取。该示例用于说明可选业务方向，不代表已经形成特定测试结论。</p>
+<p>操作说明：在“解译模型库”中进入“算法平台”，定位“高分影像智能车辆提取”条目并打开编辑工具箱。进入“参数定义”页，核对输入数据（DATA_INPUT_DIR1）和资源套餐（SYS_RESOURCE）。需要修改时按页面字段填写或选择，完成后单击“保存”；不保存修改时单击“取消”。</p>
+<p>输出说明：<a href="#fig-06-017">图6.17</a>未展示独立输出字段或结果页面，输出名称、保存位置和结果类型应以实际任务运行页面及模型当前配置为准。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：输入对象应与模型名称和类别配置一致；提交前核对数据选择和资源套餐，保存后重新打开条目确认配置已经回显。</p>
+</div>
+<p>该模型的参数定义页面如<a href="#fig-06-017">图6.17</a>所示。图中字段用于确认当前可配置项，不应据此推断截图未显示的精度、速度或文件格式。</p>
+<figure id="fig-06-017" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-017.png" alt="高分影像智能车辆提取模型配置界面">
+  <figcaption>图6.17 高分影像智能车辆提取模型配置界面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（4）智能海岸线提取</p></li>
+</ul>
+<p>功能说明：用于配置海岸线提取任务；参数定义页同时给出绿波段、近红外波段和保留曲线数量等字段。</p>
+<p>典型应用：海岸线提取。该示例用于说明可选业务方向，不代表已经形成特定测试结论。</p>
+<p>操作说明：在“解译模型库”中进入“算法平台”，定位“智能海岸线提取”条目并打开编辑工具箱。进入“参数定义”页，核对输入数据、类别（coastline）、绿波段索引、近红外波段索引、保留曲线数量和资源套餐。需要修改时按页面字段填写或选择，完成后单击“保存”；不保存修改时单击“取消”。</p>
+<p>输出说明：<a href="#fig-06-018">图6.18</a>未展示独立输出字段或结果页面，输出名称、保存位置和结果类型应以实际任务运行页面及模型当前配置为准。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：输入对象应与模型名称和类别配置一致；提交前核对数据选择和资源套餐，保存后重新打开条目确认配置已经回显。</p>
+</div>
+<p>该模型的参数定义页面如<a href="#fig-06-018">图6.18</a>所示。图中字段用于确认当前可配置项，不应据此推断截图未显示的精度、速度或文件格式。</p>
+<figure id="fig-06-018" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-018.png" alt="智能海岸线提取模型配置界面">
+  <figcaption>图6.18 智能海岸线提取模型配置界面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（5）高分影像智能耕地提取</p></li>
+</ul>
+<p>功能说明：面向高分影像中的耕地对象配置解译任务。</p>
+<p>典型应用：耕地提取；提取结果可作为后续面积统计等任务的输入。该示例用于说明可选业务方向，不代表已经形成特定测试结论。</p>
+<p>操作说明：在“解译模型库”中进入“算法平台”，定位“高分影像智能耕地提取”条目并打开编辑工具箱。进入“参数定义”页，核对输入数据、类别（耕地）和资源套餐。需要修改时按页面字段填写或选择，完成后单击“保存”；不保存修改时单击“取消”。</p>
+<p>输出说明：<a href="#fig-06-019">图6.19</a>未展示独立输出字段或结果页面，输出名称、保存位置和结果类型应以实际任务运行页面及模型当前配置为准。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：输入对象应与模型名称和类别配置一致；提交前核对数据选择和资源套餐，保存后重新打开条目确认配置已经回显。</p>
+</div>
+<p>该模型的参数定义页面如<a href="#fig-06-019">图6.19</a>所示。图中字段用于确认当前可配置项，不应据此推断截图未显示的精度、速度或文件格式。</p>
+<figure id="fig-06-019" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-019.png" alt="高分影像智能耕地提取模型配置界面">
+  <figcaption>图6.19 高分影像智能耕地提取模型配置界面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（6）高分影像智能桥梁提取</p></li>
+</ul>
+<p>功能说明：面向高分影像中的桥梁目标配置解译任务。</p>
+<p>典型应用：桥梁目标提取。该示例用于说明可选业务方向，不代表已经形成特定测试结论。</p>
+<p>操作说明：在“解译模型库”中进入“算法平台”，定位“高分影像智能桥梁提取”条目并打开编辑工具箱。进入“参数定义”页，核对输入数据（DATA_INPUT_DIR1）和资源套餐（SYS_RESOURCE）。需要修改时按页面字段填写或选择，完成后单击“保存”；不保存修改时单击“取消”。</p>
+<p>输出说明：<a href="#fig-06-020">图6.20</a>未展示独立输出字段或结果页面，输出名称、保存位置和结果类型应以实际任务运行页面及模型当前配置为准。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：输入对象应与模型名称和类别配置一致；提交前核对数据选择和资源套餐，保存后重新打开条目确认配置已经回显。</p>
+</div>
+<p>该模型的参数定义页面如<a href="#fig-06-020">图6.20</a>所示。图中字段用于确认当前可配置项，不应据此推断截图未显示的精度、速度或文件格式。</p>
+<figure id="fig-06-020" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-020.png" alt="高分影像智能桥梁提取模型配置界面">
+  <figcaption>图6.20 高分影像智能桥梁提取模型配置界面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（7）高分影像智能光伏提取（配置一）</p></li>
+</ul>
+<p>功能说明：页面标题显示为高分影像智能光伏提取，本项用于记录该模型的一组工具箱配置。</p>
+<p>典型应用：光伏设施目标提取。该示例用于说明可选业务方向，不代表已经形成特定测试结论。</p>
+<p>操作说明：在“解译模型库”中进入“算法平台”，定位“高分影像智能光伏提取”条目并打开编辑工具箱。进入“参数定义”页，核对输入数据（DATA_INPUT_DIR1）和资源套餐（SYS_RESOURCE）。需要修改时按页面字段填写或选择，完成后单击“保存”；不保存修改时单击“取消”。</p>
+<p>输出说明：<a href="#fig-06-021">图6.21</a>未展示独立输出字段或结果页面，输出名称、保存位置和结果类型应以实际任务运行页面及模型当前配置为准。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：资料中另有同名配置，使用时应以模型卡片、镜像标识和参数定义共同区分。</p>
+</div>
+<p>该模型的参数定义页面如<a href="#fig-06-021">图6.21</a>所示。图中字段用于确认当前可配置项，不应据此推断截图未显示的精度、速度或文件格式。</p>
+<figure id="fig-06-021" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-021.png" alt="高分影像智能光伏提取（配置一）模型配置界面">
+  <figcaption>图6.21 高分影像智能光伏提取（配置一）模型配置界面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（8）高分影像智能道路提取</p></li>
+</ul>
+<p>功能说明：面向高分影像中的道路对象配置解译任务。</p>
+<p>典型应用：道路提取；提取结果可作为后续中心线或线形处理的输入。该示例用于说明可选业务方向，不代表已经形成特定测试结论。</p>
+<p>操作说明：在“解译模型库”中进入“算法平台”，定位“高分影像智能道路提取”条目并打开编辑工具箱。进入“参数定义”页，核对输入路径、类别（道路）和资源套餐。需要修改时按页面字段填写或选择，完成后单击“保存”；不保存修改时单击“取消”。</p>
+<p>输出说明：<a href="#fig-06-022">图6.22</a>未展示独立输出字段或结果页面，输出名称、保存位置和结果类型应以实际任务运行页面及模型当前配置为准。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：输入对象应与模型名称和类别配置一致；提交前核对数据选择和资源套餐，保存后重新打开条目确认配置已经回显。</p>
+</div>
+<p>该模型的参数定义页面如<a href="#fig-06-022">图6.22</a>所示。图中字段用于确认当前可配置项，不应据此推断截图未显示的精度、速度或文件格式。</p>
+<figure id="fig-06-022" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-022.png" alt="高分影像智能道路提取模型配置界面">
+  <figcaption>图6.22 高分影像智能道路提取模型配置界面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（9）高分影像智能彩钢房提取</p></li>
+</ul>
+<p>功能说明：面向高分影像中的彩钢房对象配置解译任务。</p>
+<p>典型应用：彩钢房提取。该示例用于说明可选业务方向，不代表已经形成特定测试结论。</p>
+<p>操作说明：在“解译模型库”中进入“算法平台”，定位“高分影像智能彩钢房提取”条目并打开编辑工具箱。进入“参数定义”页，核对输入数据、类别（彩钢房）和资源套餐。需要修改时按页面字段填写或选择，完成后单击“保存”；不保存修改时单击“取消”。</p>
+<p>输出说明：<a href="#fig-06-023">图6.23</a>未展示独立输出字段或结果页面，输出名称、保存位置和结果类型应以实际任务运行页面及模型当前配置为准。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：输入对象应与模型名称和类别配置一致；提交前核对数据选择和资源套餐，保存后重新打开条目确认配置已经回显。</p>
+</div>
+<p>该模型的参数定义页面如<a href="#fig-06-023">图6.23</a>所示。图中字段用于确认当前可配置项，不应据此推断截图未显示的精度、速度或文件格式。</p>
+<figure id="fig-06-023" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-023.png" alt="高分影像智能彩钢房提取模型配置界面">
+  <figcaption>图6.23 高分影像智能彩钢房提取模型配置界面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（10）高分影像智能滩涂提取</p></li>
+</ul>
+<p>功能说明：面向高分影像中的滩涂对象配置解译任务。</p>
+<p>典型应用：滩涂区域提取。该示例用于说明可选业务方向，不代表已经形成特定测试结论。</p>
+<p>操作说明：在“解译模型库”中进入“算法平台”，定位“高分影像智能滩涂提取”条目并打开编辑工具箱。进入“参数定义”页，核对输入数据、类别字段、分割阈值（HT_THRESHOLD）和资源套餐。需要修改时按页面字段填写或选择，完成后单击“保存”；不保存修改时单击“取消”。</p>
+<p>输出说明：<a href="#fig-06-024">图6.24</a>未展示独立输出字段或结果页面，输出名称、保存位置和结果类型应以实际任务运行页面及模型当前配置为准。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：参数页中的类别默认值采用英文标识，实际调用前应与模型说明核对类别含义。</p>
+</div>
+<p>该模型的参数定义页面如<a href="#fig-06-024">图6.24</a>所示。图中字段用于确认当前可配置项，不应据此推断截图未显示的精度、速度或文件格式。</p>
+<figure id="fig-06-024" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-024.png" alt="高分影像智能滩涂提取模型配置界面">
+  <figcaption>图6.24 高分影像智能滩涂提取模型配置界面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（11）高分影像智能林地提取</p></li>
+</ul>
+<p>功能说明：面向高分影像中的林地对象配置解译任务。</p>
+<p>典型应用：林地提取；提取结果可作为后续高度或面积分析的输入。该示例用于说明可选业务方向，不代表已经形成特定测试结论。</p>
+<p>操作说明：在“解译模型库”中进入“算法平台”，定位“高分影像智能林地提取”条目并打开编辑工具箱。进入“参数定义”页，核对输入数据、类别（林地）和资源套餐。需要修改时按页面字段填写或选择，完成后单击“保存”；不保存修改时单击“取消”。</p>
+<p>输出说明：<a href="#fig-06-025">图6.25</a>未展示独立输出字段或结果页面，输出名称、保存位置和结果类型应以实际任务运行页面及模型当前配置为准。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：输入对象应与模型名称和类别配置一致；提交前核对数据选择和资源套餐，保存后重新打开条目确认配置已经回显。</p>
+</div>
+<p>该模型的参数定义页面如<a href="#fig-06-025">图6.25</a>所示。图中字段用于确认当前可配置项，不应据此推断截图未显示的精度、速度或文件格式。</p>
+<figure id="fig-06-025" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-025.png" alt="高分影像智能林地提取模型配置界面">
+  <figcaption>图6.25 高分影像智能林地提取模型配置界面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（12）储油罐测试</p></li>
+</ul>
+<p>功能说明：页面以“训练模型预测”类型配置储油罐相关预测任务。</p>
+<p>典型应用：储油罐目标预测。该示例用于说明可选业务方向，不代表已经形成特定测试结论。</p>
+<p>操作说明：在“解译模型库”中进入“算法平台”，定位“储油罐测试”条目并打开编辑工具箱。进入“参数定义”页，核对波段数（band_size）、文件后缀（img_suffix）、预测文件（img_root）和资源套餐。需要修改时按页面字段填写或选择，完成后单击“保存”；不保存修改时单击“取消”。</p>
+<p>输出说明：<a href="#fig-06-026">图6.26</a>未展示独立输出字段或结果页面，输出名称、保存位置和结果类型应以实际任务运行页面及模型当前配置为准。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：名称中含“测试”，正式使用前应确认该条目的发布状态和适用范围。</p>
+</div>
+<p>该模型的参数定义页面如<a href="#fig-06-026">图6.26</a>所示。图中字段用于确认当前可配置项，不应据此推断截图未显示的精度、速度或文件格式。</p>
+<figure id="fig-06-026" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-026.png" alt="储油罐测试模型配置界面">
+  <figcaption>图6.26 储油罐测试模型配置界面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（13）高分影像智能水产养殖提取</p></li>
+</ul>
+<p>功能说明：面向高分影像中的水产养殖相关区域配置解译任务。</p>
+<p>典型应用：水产养殖区域提取。该示例用于说明可选业务方向，不代表已经形成特定测试结论。</p>
+<p>操作说明：在“解译模型库”中进入“算法平台”，定位“高分影像智能水产养殖提取”条目并打开编辑工具箱。进入“参数定义”页，核对输入数据（DATA_INPUT_DIR1）和资源套餐（SYS_RESOURCE）。需要修改时按页面字段填写或选择，完成后单击“保存”；不保存修改时单击“取消”。</p>
+<p>输出说明：<a href="#fig-06-027">图6.27</a>未展示独立输出字段或结果页面，输出名称、保存位置和结果类型应以实际任务运行页面及模型当前配置为准。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：输入对象应与模型名称和类别配置一致；提交前核对数据选择和资源套餐，保存后重新打开条目确认配置已经回显。</p>
+</div>
+<p>该模型的参数定义页面如<a href="#fig-06-027">图6.27</a>所示。图中字段用于确认当前可配置项，不应据此推断截图未显示的精度、速度或文件格式。</p>
+<figure id="fig-06-027" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-027.png" alt="高分影像智能水产养殖提取模型配置界面">
+  <figcaption>图6.27 高分影像智能水产养殖提取模型配置界面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（14）高分影像智能海冰提取</p></li>
+</ul>
+<p>功能说明：面向遥感影像中的海冰对象配置解译任务。</p>
+<p>典型应用：海冰区域提取。该示例用于说明可选业务方向，不代表已经形成特定测试结论。</p>
+<p>操作说明：在“解译模型库”中进入“算法平台”，定位“高分影像智能海冰提取”条目并打开编辑工具箱。进入“参数定义”页，核对输入数据、类别（sea_ice）和资源套餐。需要修改时按页面字段填写或选择，完成后单击“保存”；不保存修改时单击“取消”。</p>
+<p>输出说明：<a href="#fig-06-028">图6.28</a>未展示独立输出字段或结果页面，输出名称、保存位置和结果类型应以实际任务运行页面及模型当前配置为准。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：输入对象应与模型名称和类别配置一致；提交前核对数据选择和资源套餐，保存后重新打开条目确认配置已经回显。</p>
+</div>
+<p>该模型的参数定义页面如<a href="#fig-06-028">图6.28</a>所示。图中字段用于确认当前可配置项，不应据此推断截图未显示的精度、速度或文件格式。</p>
+<figure id="fig-06-028" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-028.png" alt="高分影像智能海冰提取模型配置界面">
+  <figcaption>图6.28 高分影像智能海冰提取模型配置界面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（15）高分影像智能蔬菜大棚提取</p></li>
+</ul>
+<p>功能说明：面向高分影像中的蔬菜大棚对象配置解译任务。</p>
+<p>典型应用：蔬菜大棚提取。该示例用于说明可选业务方向，不代表已经形成特定测试结论。</p>
+<p>操作说明：在“解译模型库”中进入“算法平台”，定位“高分影像智能蔬菜大棚提取”条目并打开编辑工具箱。进入“参数定义”页，核对输入数据、类别（大棚）和资源套餐。需要修改时按页面字段填写或选择，完成后单击“保存”；不保存修改时单击“取消”。</p>
+<p>输出说明：<a href="#fig-06-029">图6.29</a>未展示独立输出字段或结果页面，输出名称、保存位置和结果类型应以实际任务运行页面及模型当前配置为准。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：输入对象应与模型名称和类别配置一致；提交前核对数据选择和资源套餐，保存后重新打开条目确认配置已经回显。</p>
+</div>
+<p>该模型的参数定义页面如<a href="#fig-06-029">图6.29</a>所示。图中字段用于确认当前可配置项，不应据此推断截图未显示的精度、速度或文件格式。</p>
+<figure id="fig-06-029" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-029.png" alt="高分影像智能蔬菜大棚提取模型配置界面">
+  <figcaption>图6.29 高分影像智能蔬菜大棚提取模型配置界面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（16）高分影像智能高压线塔提取</p></li>
+</ul>
+<p>功能说明：面向高分影像中的高压线塔目标配置解译任务。</p>
+<p>典型应用：高压线塔目标提取。该示例用于说明可选业务方向，不代表已经形成特定测试结论。</p>
+<p>操作说明：在“解译模型库”中进入“算法平台”，定位“高分影像智能高压线塔提取”条目并打开编辑工具箱。进入“参数定义”页，核对输入路径（DATA_INPUT_DIR1）和资源套餐（SYS_RESOURCE）。需要修改时按页面字段填写或选择，完成后单击“保存”；不保存修改时单击“取消”。</p>
+<p>输出说明：<a href="#fig-06-030">图6.30</a>未展示独立输出字段或结果页面，输出名称、保存位置和结果类型应以实际任务运行页面及模型当前配置为准。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：输入对象应与模型名称和类别配置一致；提交前核对数据选择和资源套餐，保存后重新打开条目确认配置已经回显。</p>
+</div>
+<p>该模型的参数定义页面如<a href="#fig-06-030">图6.30</a>所示。图中字段用于确认当前可配置项，不应据此推断截图未显示的精度、速度或文件格式。</p>
+<figure id="fig-06-030" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-030.png" alt="高分影像智能高压线塔提取模型配置界面">
+  <figcaption>图6.30 高分影像智能高压线塔提取模型配置界面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（17）高分影像智能高尔夫球场提取</p></li>
+</ul>
+<p>功能说明：面向高分影像中的高尔夫球场目标配置解译任务。</p>
+<p>典型应用：高尔夫球场目标提取。该示例用于说明可选业务方向，不代表已经形成特定测试结论。</p>
+<p>操作说明：在“解译模型库”中进入“算法平台”，定位“高分影像智能高尔夫球场提取”条目并打开编辑工具箱。进入“参数定义”页，核对输入数据、入口类别（object_detection）、目标过滤值（golffield）、检测阈值（OD_CONF）和资源套餐。需要修改时按页面字段填写或选择，完成后单击“保存”；不保存修改时单击“取消”。</p>
+<p>输出说明：<a href="#fig-06-031">图6.31</a>未展示独立输出字段或结果页面，输出名称、保存位置和结果类型应以实际任务运行页面及模型当前配置为准。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：输入对象应与模型名称和类别配置一致；提交前核对数据选择和资源套餐，保存后重新打开条目确认配置已经回显。</p>
+</div>
+<p>该模型的参数定义页面如<a href="#fig-06-031">图6.31</a>所示。图中字段用于确认当前可配置项，不应据此推断截图未显示的精度、速度或文件格式。</p>
+<figure id="fig-06-031" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-031.png" alt="高分影像智能高尔夫球场提取模型配置界面">
+  <figcaption>图6.31 高分影像智能高尔夫球场提取模型配置界面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（18）高分影像智能灯杆提取</p></li>
+</ul>
+<p>功能说明：面向高分影像中的灯杆目标配置解译任务。</p>
+<p>典型应用：灯杆目标提取。该示例用于说明可选业务方向，不代表已经形成特定测试结论。</p>
+<p>操作说明：在“解译模型库”中进入“算法平台”，定位“高分影像智能灯杆提取”条目并打开编辑工具箱。进入“参数定义”页，核对输入数据、类别（lamp_post）和资源套餐。需要修改时按页面字段填写或选择，完成后单击“保存”；不保存修改时单击“取消”。</p>
+<p>输出说明：<a href="#fig-06-032">图6.32</a>未展示独立输出字段或结果页面，输出名称、保存位置和结果类型应以实际任务运行页面及模型当前配置为准。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：输入对象应与模型名称和类别配置一致；提交前核对数据选择和资源套餐，保存后重新打开条目确认配置已经回显。</p>
+</div>
+<p>该模型的参数定义页面如<a href="#fig-06-032">图6.32</a>所示。图中字段用于确认当前可配置项，不应据此推断截图未显示的精度、速度或文件格式。</p>
+<figure id="fig-06-032" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-032.png" alt="高分影像智能灯杆提取模型配置界面">
+  <figcaption>图6.32 高分影像智能灯杆提取模型配置界面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（19）高分影像智能储油罐提取</p></li>
+</ul>
+<p>功能说明：面向高分影像中的储油罐目标配置解译任务。</p>
+<p>典型应用：储油罐目标提取。该示例用于说明可选业务方向，不代表已经形成特定测试结论。</p>
+<p>操作说明：在“解译模型库”中进入“算法平台”，定位“高分影像智能储油罐提取”条目并打开编辑工具箱。进入“参数定义”页，核对输入数据（DATA_INPUT_DIR1）和资源套餐（SYS_RESOURCE）。需要修改时按页面字段填写或选择，完成后单击“保存”；不保存修改时单击“取消”。</p>
+<p>输出说明：<a href="#fig-06-033">图6.33</a>未展示独立输出字段或结果页面，输出名称、保存位置和结果类型应以实际任务运行页面及模型当前配置为准。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：输入对象应与模型名称和类别配置一致；提交前核对数据选择和资源套餐，保存后重新打开条目确认配置已经回显。</p>
+</div>
+<p>该模型的参数定义页面如<a href="#fig-06-033">图6.33</a>所示。图中字段用于确认当前可配置项，不应据此推断截图未显示的精度、速度或文件格式。</p>
+<figure id="fig-06-033" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-033.png" alt="高分影像智能储油罐提取模型配置界面">
+  <figcaption>图6.33 高分影像智能储油罐提取模型配置界面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（20）高分影像智能舰船提取</p></li>
+</ul>
+<p>功能说明：面向高分影像中的舰船目标配置解译任务。</p>
+<p>典型应用：舰船目标提取。该示例用于说明可选业务方向，不代表已经形成特定测试结论。</p>
+<p>操作说明：在“解译模型库”中进入“算法平台”，定位“高分影像智能舰船提取”条目并打开编辑工具箱。进入“参数定义”页，核对输入数据（DATA_INPUT_DIR1）和资源套餐（SYS_RESOURCE）。需要修改时按页面字段填写或选择，完成后单击“保存”；不保存修改时单击“取消”。</p>
+<p>输出说明：<a href="#fig-06-034">图6.34</a>未展示独立输出字段或结果页面，输出名称、保存位置和结果类型应以实际任务运行页面及模型当前配置为准。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：输入对象应与模型名称和类别配置一致；提交前核对数据选择和资源套餐，保存后重新打开条目确认配置已经回显。</p>
+</div>
+<p>该模型的参数定义页面如<a href="#fig-06-034">图6.34</a>所示。图中字段用于确认当前可配置项，不应据此推断截图未显示的精度、速度或文件格式。</p>
+<figure id="fig-06-034" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-034.png" alt="高分影像智能舰船提取模型配置界面">
+  <figcaption>图6.34 高分影像智能舰船提取模型配置界面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（21）高分影像智能溢油提取</p></li>
+</ul>
+<p>功能说明：面向遥感影像中的溢油区域配置解译任务。</p>
+<p>典型应用：溢油区域提取。该示例用于说明可选业务方向，不代表已经形成特定测试结论。</p>
+<p>操作说明：在“解译模型库”中进入“算法平台”，定位“高分影像智能溢油提取”条目并打开编辑工具箱。进入“参数定义”页，核对输入数据、类别（oil_spill）和资源套餐。需要修改时按页面字段填写或选择，完成后单击“保存”；不保存修改时单击“取消”。</p>
+<p>输出说明：<a href="#fig-06-035">图6.35</a>未展示独立输出字段或结果页面，输出名称、保存位置和结果类型应以实际任务运行页面及模型当前配置为准。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：输入对象应与模型名称和类别配置一致；提交前核对数据选择和资源套餐，保存后重新打开条目确认配置已经回显。</p>
+</div>
+<p>该模型的参数定义页面如<a href="#fig-06-035">图6.35</a>所示。图中字段用于确认当前可配置项，不应据此推断截图未显示的精度、速度或文件格式。</p>
+<figure id="fig-06-035" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-035.png" alt="高分影像智能溢油提取模型配置界面">
+  <figcaption>图6.35 高分影像智能溢油提取模型配置界面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（22）高分影像智能井盖提取</p></li>
+</ul>
+<p>功能说明：面向高分影像中的井盖目标配置解译任务。</p>
+<p>典型应用：井盖目标提取。该示例用于说明可选业务方向，不代表已经形成特定测试结论。</p>
+<p>操作说明：在“解译模型库”中进入“算法平台”，定位“高分影像智能井盖提取”条目并打开编辑工具箱。进入“参数定义”页，核对输入数据、类别（manhole）和资源套餐。需要修改时按页面字段填写或选择，完成后单击“保存”；不保存修改时单击“取消”。</p>
+<p>输出说明：<a href="#fig-06-036">图6.36</a>未展示独立输出字段或结果页面，输出名称、保存位置和结果类型应以实际任务运行页面及模型当前配置为准。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：输入对象应与模型名称和类别配置一致；提交前核对数据选择和资源套餐，保存后重新打开条目确认配置已经回显。</p>
+</div>
+<p>该模型的参数定义页面如<a href="#fig-06-036">图6.36</a>所示。图中字段用于确认当前可配置项，不应据此推断截图未显示的精度、速度或文件格式。</p>
+<figure id="fig-06-036" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-036.png" alt="高分影像智能井盖提取模型配置界面">
+  <figcaption>图6.36 高分影像智能井盖提取模型配置界面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（23）高分影像智能建筑工地提取</p></li>
+</ul>
+<p>功能说明：面向高分影像中的建筑工地区域配置解译任务。</p>
+<p>典型应用：建筑工地区域提取。该示例用于说明可选业务方向，不代表已经形成特定测试结论。</p>
+<p>操作说明：在“解译模型库”中进入“算法平台”，定位“高分影像智能建筑工地提取”条目并打开编辑工具箱。进入“参数定义”页，核对输入数据（DATA_INPUT_DIR1）和资源套餐（SYS_RESOURCE）。需要修改时按页面字段填写或选择，完成后单击“保存”；不保存修改时单击“取消”。</p>
+<p>输出说明：<a href="#fig-06-037">图6.37</a>未展示独立输出字段或结果页面，输出名称、保存位置和结果类型应以实际任务运行页面及模型当前配置为准。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：输入对象应与模型名称和类别配置一致；提交前核对数据选择和资源套餐，保存后重新打开条目确认配置已经回显。</p>
+</div>
+<p>该模型的参数定义页面如<a href="#fig-06-037">图6.37</a>所示。图中字段用于确认当前可配置项，不应据此推断截图未显示的精度、速度或文件格式。</p>
+<figure id="fig-06-037" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-037.png" alt="高分影像智能建筑工地提取模型配置界面">
+  <figcaption>图6.37 高分影像智能建筑工地提取模型配置界面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（24）高分影像智能火点提取</p></li>
+</ul>
+<p>功能说明：面向遥感影像中的火点配置解译任务；参数定义页给出类别和火点相关阈值字段。</p>
+<p>典型应用：火点提取。该示例用于说明可选业务方向，不代表已经形成特定测试结论。</p>
+<p>操作说明：在“解译模型库”中进入“算法平台”，定位“高分影像智能火点提取”条目并打开编辑工具箱。进入“参数定义”页，核对输入数据、类别（fire）、FIRE_TIR_ONLY、FIRE_MIR_ABS和资源套餐。需要修改时按页面字段填写或选择，完成后单击“保存”；不保存修改时单击“取消”。</p>
+<p>输出说明：<a href="#fig-06-038">图6.38</a>未展示独立输出字段或结果页面，输出名称、保存位置和结果类型应以实际任务运行页面及模型当前配置为准。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：输入对象应与模型名称和类别配置一致；提交前核对数据选择和资源套餐，保存后重新打开条目确认配置已经回显。</p>
+</div>
+<p>该模型的参数定义页面如<a href="#fig-06-038">图6.38</a>所示。图中字段用于确认当前可配置项，不应据此推断截图未显示的精度、速度或文件格式。</p>
+<figure id="fig-06-038" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-038.png" alt="高分影像智能火点提取模型配置界面">
+  <figcaption>图6.38 高分影像智能火点提取模型配置界面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（25）高分影像智能水体提取</p></li>
+</ul>
+<p>功能说明：面向高分影像中的水体对象配置解译任务。</p>
+<p>典型应用：水体提取；提取结果可作为后续河道或面积分析的输入。该示例用于说明可选业务方向，不代表已经形成特定测试结论。</p>
+<p>操作说明：在“解译模型库”中进入“算法平台”，定位“高分影像智能水体提取”条目并打开编辑工具箱。进入“参数定义”页，核对输入数据、类别（水体）和资源套餐。需要修改时按页面字段填写或选择，完成后单击“保存”；不保存修改时单击“取消”。</p>
+<p>输出说明：<a href="#fig-06-039">图6.39</a>未展示独立输出字段或结果页面，输出名称、保存位置和结果类型应以实际任务运行页面及模型当前配置为准。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：输入对象应与模型名称和类别配置一致；提交前核对数据选择和资源套餐，保存后重新打开条目确认配置已经回显。</p>
+</div>
+<p>该模型的参数定义页面如<a href="#fig-06-039">图6.39</a>所示。图中字段用于确认当前可配置项，不应据此推断截图未显示的精度、速度或文件格式。</p>
+<figure id="fig-06-039" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-039.png" alt="高分影像智能水体提取模型配置界面">
+  <figcaption>图6.39 高分影像智能水体提取模型配置界面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（26）土壤含水率</p></li>
+</ul>
+<p>功能说明：参数定义页用于配置土壤含水率分析所需的双通道输入及相关计算字段。</p>
+<p>典型应用：土壤含水率分析。该示例用于说明可选业务方向，不代表已经形成特定测试结论。</p>
+<p>操作说明：在“解译模型库”中进入“算法平台”，定位“土壤含水率”条目并打开编辑工具箱。进入“参数定义”页，核对类别（soil_moisture）、VV波段、VH波段、是否DB数据、角度和资源套餐。需要修改时按页面字段填写或选择，完成后单击“保存”；不保存修改时单击“取消”。</p>
+<p>输出说明：<a href="#fig-06-040">图6.40</a>未展示独立输出字段或结果页面，输出名称、保存位置和结果类型应以实际任务运行页面及模型当前配置为准。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：输入对象应与模型名称和类别配置一致；提交前核对数据选择和资源套餐，保存后重新打开条目确认配置已经回显。</p>
+</div>
+<p>该模型的参数定义页面如<a href="#fig-06-040">图6.40</a>所示。图中字段用于确认当前可配置项，不应据此推断截图未显示的精度、速度或文件格式。</p>
+<figure id="fig-06-040" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-040.png" alt="土壤含水率模型配置界面">
+  <figcaption>图6.40 土壤含水率模型配置界面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（27）高分影像智能光伏提取（配置二）</p></li>
+</ul>
+<p>功能说明：页面标题仍显示为高分影像智能光伏提取，但参数页的类别默认值显示为construction site。</p>
+<p>典型应用：应在核对模型条目与类别配置后再确定应用任务。该示例用于说明可选业务方向，不代表已经形成特定测试结论。</p>
+<p>操作说明：在“解译模型库”中进入“算法平台”，定位“高分影像智能光伏提取”条目并打开编辑工具箱。进入“参数定义”页，核对输入数据、类别（construction site）和资源套餐。需要修改时按页面字段填写或选择，完成后单击“保存”；不保存修改时单击“取消”。</p>
+<p>输出说明：<a href="#fig-06-041">图6.41</a>未展示独立输出字段或结果页面，输出名称、保存位置和结果类型应以实际任务运行页面及模型当前配置为准。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：页面标题与类别默认值不一致，属于必须现场核实的配置项；手册不据此推断真实类别。</p>
+</div>
+<p>该模型的参数定义页面如<a href="#fig-06-041">图6.41</a>所示。图中字段用于确认当前可配置项，不应据此推断截图未显示的精度、速度或文件格式。</p>
+<figure id="fig-06-041" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-041.png" alt="高分影像智能光伏提取（配置二）模型配置界面">
+  <figcaption>图6.41 高分影像智能光伏提取（配置二）模型配置界面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（28）开集sam3分类</p></li>
+</ul>
+<p>功能说明：页面用于配置开集sam3分类条目的输入数据、类别和运行资源。</p>
+<p>典型应用：按当前类别配置开展分类任务。该示例用于说明可选业务方向，不代表已经形成特定测试结论。</p>
+<p>操作说明：在“解译模型库”中进入“算法平台”，定位“开集sam3分类”条目并打开编辑工具箱。进入“参数定义”页，核对输入数据、类别（页面默认值为water）和资源套餐。需要修改时按页面字段填写或选择，完成后单击“保存”；不保存修改时单击“取消”。</p>
+<p>输出说明：<a href="#fig-06-042">图6.42</a>未展示独立输出字段或结果页面，输出名称、保存位置和结果类型应以实际任务运行页面及模型当前配置为准。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：类别默认值可以调整时，应以实际任务对象和平台当前配置为准。</p>
+</div>
+<p>该模型的参数定义页面如<a href="#fig-06-042">图6.42</a>所示。图中字段用于确认当前可配置项，不应据此推断截图未显示的精度、速度或文件格式。</p>
+<figure id="fig-06-042" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-042.png" alt="开集sam3分类模型配置界面">
+  <figcaption>图6.42 开集sam3分类模型配置界面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（29）土地利用分类</p></li>
+</ul>
+<p>功能说明：面向遥感影像中的土地利用类别配置分类任务。</p>
+<p>典型应用：土地利用分类；结果可作为地类面积统计的输入。该示例用于说明可选业务方向，不代表已经形成特定测试结论。</p>
+<p>操作说明：在“解译模型库”中进入“算法平台”，定位“土地利用分类”条目并打开编辑工具箱。进入“参数定义”页，核对输入数据、类别（页面默认值为all）和资源套餐。需要修改时按页面字段填写或选择，完成后单击“保存”；不保存修改时单击“取消”。</p>
+<p>输出说明：<a href="#fig-06-043">图6.43</a>未展示独立输出字段或结果页面，输出名称、保存位置和结果类型应以实际任务运行页面及模型当前配置为准。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：输入对象应与模型名称和类别配置一致；提交前核对数据选择和资源套餐，保存后重新打开条目确认配置已经回显。</p>
+</div>
+<p>该模型的参数定义页面如<a href="#fig-06-043">图6.43</a>所示。图中字段用于确认当前可配置项，不应据此推断截图未显示的精度、速度或文件格式。</p>
+<figure id="fig-06-043" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-043.png" alt="土地利用分类模型配置界面">
+  <figcaption>图6.43 土地利用分类模型配置界面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（30）高分影像智能固化池提取</p></li>
+</ul>
+<p>功能说明：面向高分影像中的固化池目标配置解译任务。</p>
+<p>典型应用：固化池目标提取。该示例用于说明可选业务方向，不代表已经形成特定测试结论。</p>
+<p>操作说明：在“解译模型库”中进入“算法平台”，定位“高分影像智能固化池提取”条目并打开编辑工具箱。进入“参数定义”页，核对输入路径、类别（curing_pool）、检测阈值（OD_CONF）和资源套餐。需要修改时按页面字段填写或选择，完成后单击“保存”；不保存修改时单击“取消”。</p>
+<p>输出说明：<a href="#fig-06-044">图6.44</a>未展示独立输出字段或结果页面，输出名称、保存位置和结果类型应以实际任务运行页面及模型当前配置为准。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：输入对象应与模型名称和类别配置一致；提交前核对数据选择和资源套餐，保存后重新打开条目确认配置已经回显。</p>
+</div>
+<p>该模型的参数定义页面如<a href="#fig-06-044">图6.44</a>所示。图中字段用于确认当前可配置项，不应据此推断截图未显示的精度、速度或文件格式。</p>
+<figure id="fig-06-044" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-044.png" alt="高分影像智能固化池提取模型配置界面">
+  <figcaption>图6.44 高分影像智能固化池提取模型配置界面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（31）高分影像通用目标提取</p></li>
+</ul>
+<p>功能说明：用于配置高分影像通用目标提取任务，页面提供目标检测类别及阈值字段。</p>
+<p>典型应用：按平台当前目标类别配置开展目标提取。该示例用于说明可选业务方向，不代表已经形成特定测试结论。</p>
+<p>操作说明：在“解译模型库”中进入“算法平台”，定位“高分影像通用目标提取”条目并打开编辑工具箱。进入“参数定义”页，核对输入数据、类别（object_detection）、检测阈值（OD_CONF）和资源套餐。需要修改时按页面字段填写或选择，完成后单击“保存”；不保存修改时单击“取消”。</p>
+<p>输出说明：<a href="#fig-06-045">图6.45</a>未展示独立输出字段或结果页面，输出名称、保存位置和结果类型应以实际任务运行页面及模型当前配置为准。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：输入对象应与模型名称和类别配置一致；提交前核对数据选择和资源套餐，保存后重新打开条目确认配置已经回显。</p>
+</div>
+<p>该模型的参数定义页面如<a href="#fig-06-045">图6.45</a>所示。图中字段用于确认当前可配置项，不应据此推断截图未显示的精度、速度或文件格式。</p>
+<figure id="fig-06-045" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-045.png" alt="高分影像通用目标提取模型配置界面">
+  <figcaption>图6.45 高分影像通用目标提取模型配置界面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（32）水质分析</p></li>
+</ul>
+<p>功能说明：参数定义页用于配置水质分析任务，并显示波段顺序、缩放值、分辨率和计算资源字段。</p>
+<p>典型应用：水质相关指标分析。该示例用于说明可选业务方向，不代表已经形成特定测试结论。</p>
+<p>操作说明：在“解译模型库”中进入“算法平台”，定位“水质分析”条目并打开编辑工具箱。进入“参数定义”页，核对类别（water_quality）、输入矢量、波段顺序、缩放值、分辨率、内存、CPU和GPU需求。需要修改时按页面字段填写或选择，完成后单击“保存”；不保存修改时单击“取消”。</p>
+<p>输出说明：<a href="#fig-06-046">图6.46</a>未展示独立输出字段或结果页面，输出名称、保存位置和结果类型应以实际任务运行页面及模型当前配置为准。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：<a href="#fig-06-046">图6.46</a>未展示具体指标含义和结果格式，使用时应以平台任务说明为准。</p>
+</div>
+<p>该模型的参数定义页面如<a href="#fig-06-046">图6.46</a>所示。图中字段用于确认当前可配置项，不应据此推断截图未显示的精度、速度或文件格式。</p>
+<figure id="fig-06-046" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-046.png" alt="水质分析模型配置界面">
+  <figcaption>图6.46 水质分析模型配置界面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（33）高分影像智能房屋提取</p></li>
+</ul>
+<p>功能说明：面向高分影像中的房屋对象配置解译任务。</p>
+<p>典型应用：房屋或建筑目标提取；结果可作为面积、数量或矢量后处理的输入。该示例用于说明可选业务方向，不代表已经形成特定测试结论。</p>
+<p>操作说明：在“解译模型库”中进入“算法平台”，定位“高分影像智能房屋提取”条目并打开编辑工具箱。进入“参数定义”页，核对输入路径、类别（all）和资源套餐。需要修改时按页面字段填写或选择，完成后单击“保存”；不保存修改时单击“取消”。</p>
+<p>输出说明：<a href="#fig-06-047">图6.47</a>未展示独立输出字段或结果页面，输出名称、保存位置和结果类型应以实际任务运行页面及模型当前配置为准。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：输入对象应与模型名称和类别配置一致；提交前核对数据选择和资源套餐，保存后重新打开条目确认配置已经回显。</p>
+</div>
+<p>该模型的参数定义页面如<a href="#fig-06-047">图6.47</a>所示。图中字段用于确认当前可配置项，不应据此推断截图未显示的精度、速度或文件格式。</p>
+<figure id="fig-06-047" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-047.png" alt="高分影像智能房屋提取模型配置界面">
+  <figcaption>图6.47 高分影像智能房屋提取模型配置界面</figcaption>
+</figure>
+</section>
+<section id="id3">
+<h2>6.1.2 常用工具<a class="headerlink" href="#id3" title="链接到此标题。"></a></h2>
+<p>常用工具分支提供矢量合并聚合、ROI选取、分区统计、热点提取、矢量优化和精度评价等处理条目。本批资料共包含6张工具参数定义截图，见<a href="#fig-06-048">图6.48</a>～<a href="#fig-06-053">图6.53</a>。使用工具时应先确认输入数据类型，再核对参数和计算资源；结果路径、格式和统计字段以任务运行页面为准。</p>
+<p id="table-06-002" class="table-caption">表6.2 常用工具功能概览</p>
+<div class="table-wrapper">
+<table class="docx-table">
+<tr><th>序号</th><th>工具名称</th><th>主要用途</th><th>适用数据/参数</th><th>典型输出</th></tr>
+<tr><td>1</td><td>合并聚合</td><td>对输入矢量执行合并聚合处理，并通过是否溶解参数控制处理方式</td><td>输入矢量（DATA_INPUT_DIR1）、是否DISSOLVE（MG_DISSOLVE）、内存、CPU和GPU需求</td><td>合并聚合后的处理结果，具体路径和格式以任务运行页面为准</td></tr>
+<tr><td>2</td><td>ROI选取</td><td>根据ROI矢量范围对输入对象执行选取或裁剪</td><td>输入矢量（DATA_INPUT_DIR1）、ROI矢量输入（ROI_SHP）、内存、CPU和GPU需求</td><td>ROI范围内的处理结果，具体路径和格式以任务运行页面为准</td></tr>
+<tr><td>3</td><td>分区统计分析</td><td>按行政区划或其他分区矢量对输入数据进行分区统计</td><td>输入矢量、行政区划、表头字段（ZS_NAME_FIELD）及计算资源</td><td>分区统计结果，字段和导出形式以任务运行页面为准</td></tr>
+<tr><td>4</td><td>热点提取</td><td>根据输入矢量配置热点提取或密度分析参数</td><td>输入矢量、分辨率（HS_RES）、方法（HS_METHOD）、带宽（HS_BANDWIDTH）及计算资源</td><td>热点分析结果，具体保存位置和图件形式以任务运行页面为准</td></tr>
+<tr><td>5</td><td>矢量优化</td><td>对输入矢量进行简化、填洞和小面积要素过滤等处理</td><td>输入矢量、容差阈值（VO_SIMPLIFY_TOL）、是否补洞（VO_FILL_HOLES）、面积下限（VO_MIN_AREA）及计算资源</td><td>优化后的矢量结果，具体保存路径和格式以任务运行页面为准</td></tr>
+<tr><td>6</td><td>精度评价</td><td>使用预测数据和真值数据配置精度评价任务</td><td>预测数据（DATA_INPUT_DIR1）、真值数据（DATA_INPUT_DIR2）及计算资源</td><td>评价结果，具体指标和导出形式以任务运行页面为准</td></tr>
+</table>
+</div>
+<ul class="simple">
+<li><p>（1）合并聚合</p></li>
+</ul>
+<p>工具说明：对输入矢量执行合并聚合处理，并通过是否溶解参数控制处理方式。</p>
+<p>适用输入与参数：输入矢量（DATA_INPUT_DIR1）、是否DISSOLVE（MG_DISSOLVE）、内存、CPU和GPU需求。</p>
+<p>操作步骤：1）在算法平台常用工具列表中定位“合并聚合”；2）打开编辑工具箱并进入“参数定义”页；3）选择输入数据并核对各参数；4）按任务规模选择计算资源；5）单击“保存”，再通过平台当前任务入口执行。</p>
+<p>典型应用：多个矢量成果合并；需要时对相邻要素进行溶解处理。</p>
+<p>输出与完成判据：合并聚合后的处理结果，具体路径和格式以任务运行页面为准。任务完成后应在运行页面确认状态结束、结果可访问并与输入对象对应。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：参数值会影响处理范围或结果形态。修改默认值前应记录原配置；页面仍在运行或保存时不要重复提交。涉及多个输入对象时，应核对坐标参考、覆盖范围和字段含义。</p>
+</div>
+<p>合并聚合工具的参数定义页面如<a href="#fig-06-048">图6.48</a>所示。</p>
+<figure id="fig-06-048" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-048.png" alt="合并聚合工具参数定义页面">
+  <figcaption>图6.48 合并聚合工具参数定义页面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（2）ROI选取</p></li>
+</ul>
+<p>工具说明：根据ROI矢量范围对输入对象执行选取或裁剪。</p>
+<p>适用输入与参数：输入矢量（DATA_INPUT_DIR1）、ROI矢量输入（ROI_SHP）、内存、CPU和GPU需求。</p>
+<p>操作步骤：1）在算法平台常用工具列表中定位“ROI选取”；2）打开编辑工具箱并进入“参数定义”页；3）选择输入数据并核对各参数；4）按任务规模选择计算资源；5）单击“保存”，再通过平台当前任务入口执行。</p>
+<p>典型应用：按研究区范围选取成果；多源数据相交范围处理前的区域限定。</p>
+<p>输出与完成判据：ROI范围内的处理结果，具体路径和格式以任务运行页面为准。任务完成后应在运行页面确认状态结束、结果可访问并与输入对象对应。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：参数值会影响处理范围或结果形态。修改默认值前应记录原配置；页面仍在运行或保存时不要重复提交。涉及多个输入对象时，应核对坐标参考、覆盖范围和字段含义。</p>
+</div>
+<p>ROI选取工具的参数定义页面如<a href="#fig-06-049">图6.49</a>所示。</p>
+<figure id="fig-06-049" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-049.png" alt="ROI选取工具参数定义页面">
+  <figcaption>图6.49 ROI选取工具参数定义页面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（3）分区统计分析</p></li>
+</ul>
+<p>工具说明：按行政区划或其他分区矢量对输入数据进行分区统计。</p>
+<p>适用输入与参数：输入矢量、行政区划、表头字段（ZS_NAME_FIELD）及计算资源。</p>
+<p>操作步骤：1）在算法平台常用工具列表中定位“分区统计分析”；2）打开编辑工具箱并进入“参数定义”页；3）选择输入数据并核对各参数；4）按任务规模选择计算资源；5）单击“保存”，再通过平台当前任务入口执行。</p>
+<p>典型应用：按行政区统计地类面积或数量。</p>
+<p>输出与完成判据：分区统计结果，字段和导出形式以任务运行页面为准。任务完成后应在运行页面确认状态结束、结果可访问并与输入对象对应。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：参数值会影响处理范围或结果形态。修改默认值前应记录原配置；页面仍在运行或保存时不要重复提交。涉及多个输入对象时，应核对坐标参考、覆盖范围和字段含义。</p>
+</div>
+<p>分区统计分析工具的参数定义页面如<a href="#fig-06-050">图6.50</a>所示。</p>
+<figure id="fig-06-050" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-050.png" alt="分区统计分析工具参数定义页面">
+  <figcaption>图6.50 分区统计分析工具参数定义页面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（4）热点提取</p></li>
+</ul>
+<p>工具说明：根据输入矢量配置热点提取或密度分析参数。</p>
+<p>适用输入与参数：输入矢量、分辨率（HS_RES）、方法（HS_METHOD）、带宽（HS_BANDWIDTH）及计算资源。</p>
+<p>操作步骤：1）在算法平台常用工具列表中定位“热点提取”；2）打开编辑工具箱并进入“参数定义”页；3）选择输入数据并核对各参数；4）按任务规模选择计算资源；5）单击“保存”，再通过平台当前任务入口执行。</p>
+<p>典型应用：建筑或其他目标的热点、密度分布分析。</p>
+<p>输出与完成判据：热点分析结果，具体保存位置和图件形式以任务运行页面为准。任务完成后应在运行页面确认状态结束、结果可访问并与输入对象对应。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：参数值会影响处理范围或结果形态。修改默认值前应记录原配置；页面仍在运行或保存时不要重复提交。涉及多个输入对象时，应核对坐标参考、覆盖范围和字段含义。</p>
+</div>
+<p>热点提取工具的参数定义页面如<a href="#fig-06-051">图6.51</a>所示。</p>
+<figure id="fig-06-051" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-051.png" alt="热点提取工具参数定义页面">
+  <figcaption>图6.51 热点提取工具参数定义页面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（5）矢量优化</p></li>
+</ul>
+<p>工具说明：对输入矢量进行简化、填洞和小面积要素过滤等处理。</p>
+<p>适用输入与参数：输入矢量、容差阈值（VO_SIMPLIFY_TOL）、是否补洞（VO_FILL_HOLES）、面积下限（VO_MIN_AREA）及计算资源。</p>
+<p>操作步骤：1）在算法平台常用工具列表中定位“矢量优化”；2）打开编辑工具箱并进入“参数定义”页；3）选择输入数据并核对各参数；4）按任务规模选择计算资源；5）单击“保存”，再通过平台当前任务入口执行。</p>
+<p>典型应用：优化建筑或道路等矢量成果；使用默认参数处理已上传的SHP成果。</p>
+<p>输出与完成判据：优化后的矢量结果，具体保存路径和格式以任务运行页面为准。任务完成后应在运行页面确认状态结束、结果可访问并与输入对象对应。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：参数值会影响处理范围或结果形态。修改默认值前应记录原配置；页面仍在运行或保存时不要重复提交。涉及多个输入对象时，应核对坐标参考、覆盖范围和字段含义。</p>
+</div>
+<p>矢量优化工具的参数定义页面如<a href="#fig-06-052">图6.52</a>所示。</p>
+<figure id="fig-06-052" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-052.png" alt="矢量优化工具参数定义页面">
+  <figcaption>图6.52 矢量优化工具参数定义页面</figcaption>
+</figure>
+<ul class="simple">
+<li><p>（6）精度评价</p></li>
+</ul>
+<p>工具说明：使用预测数据和真值数据配置精度评价任务。</p>
+<p>适用输入与参数：预测数据（DATA_INPUT_DIR1）、真值数据（DATA_INPUT_DIR2）及计算资源。</p>
+<p>操作步骤：1）在算法平台常用工具列表中定位“精度评价”；2）打开编辑工具箱并进入“参数定义”页；3）选择输入数据并核对各参数；4）按任务规模选择计算资源；5）单击“保存”，再通过平台当前任务入口执行。</p>
+<p>典型应用：对预测结果与真值矢量进行精度评价。</p>
+<p>输出与完成判据：评价结果，具体指标和导出形式以任务运行页面为准。任务完成后应在运行页面确认状态结束、结果可访问并与输入对象对应。</p>
+<div class="admonition caution">
+<p class="admonition-title">小心</p>
+<p>注意事项：参数值会影响处理范围或结果形态。修改默认值前应记录原配置；页面仍在运行或保存时不要重复提交。涉及多个输入对象时，应核对坐标参考、覆盖范围和字段含义。</p>
+</div>
+<p>精度评价工具的参数定义页面如<a href="#fig-06-053">图6.53</a>所示。</p>
+<figure id="fig-06-053" class="manual-figure">
+  <img src="_static/images/chapter-06/figure-06-053.png" alt="精度评价工具参数定义页面">
+  <figcaption>图6.53 精度评价工具参数定义页面</figcaption>
+</figure>
+<p>本章完成判据：算法平台中的目标模型或工具能够打开，名称、运行环境、输入字段和资源字段可核对；配置保存后再次进入页面能够正确回显。正式任务还应在相应运行入口核对任务状态、日志和结果位置。若模型名称、类别字段或默认参数之间出现不一致，应停止提交并由模型管理员确认条目配置。</p>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer>
+  <nav class="help-pager" aria-label="相邻页面导航">
+      <a href="chapter-06-overview.html" class="help-pager__card help-pager__card--prev" title="上一页：6 解译模型库" accesskey="p" rel="prev">
+        <span class="help-pager__arrow" aria-hidden="true">←</span>
+        <span class="help-pager__text"><small>上一页</small><strong>6 解译模型库</strong></span>
+      </a>
+      <a href="chapter-07-overview.html" class="help-pager__card help-pager__card--next" title="下一页：7 模型集成与运行验证" accesskey="n" rel="next">
+        <span class="help-pager__text"><small>下一页</small><strong>7 模型集成与运行验证</strong></span>
+        <span class="help-pager__arrow" aria-hidden="true">→</span>
+      </a>
+  </nav>
+  <div class="help-footer">航空信息要素智能解译分系统用户帮助中心</div>
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>

@@ -1,0 +1,547 @@
+
+
+<!DOCTYPE html>
+<html class="writer-html5" lang="zh-CN" data-content_root="./">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>5.8 研发协同管理 &mdash; 航空信息要素智能解译分系统用户帮助中心</title>
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
+      <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
+      <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
+      <link rel="stylesheet" type="text/css" href="_static/css/custom.css?v=821b05bb" />
+
+  
+    <link rel="shortcut icon" href="_static/help-center-logo.svg"/>
+      <script src="_static/jquery.js?v=5d32c60e"></script>
+      <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
+      <script src="_static/documentation_options.js?v=7d86a446"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+      <script src="_static/clipboard.min.js?v=a7894cd8"></script>
+      <script src="_static/copybutton.js?v=eef4a3d2"></script>
+      <script src="_static/translations.js?v=540d3cec"></script>
+      <script src="_static/js/custom.js?v=87926f79"></script>
+    <script src="_static/js/theme.js"></script>
+    <link rel="index" title="索引" href="genindex.html" />
+    <link rel="search" title="搜索" href="search.html" />
+    <link rel="next" title="5.9 系统管理" href="chapter-05-09.html" />
+    <link rel="prev" title="5.7 航空遥感智能体" href="chapter-05-07.html" /> 
+</head>
+
+<body class="wy-body-for-nav"> 
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side">
+      <div class="wy-side-scroll">
+        <div class="wy-side-nav-search" >
+
+          
+          
+          <a href="index.html" class="icon icon-home">
+            航空信息要素智能解译分系统用户帮助中心
+              <img src="_static/help-center-logo.svg" class="logo" alt="Logo"/>
+          </a>
+<div role="search">
+  <form id="rtd-search-form" class="wy-form" action="search.html" method="get">
+    <input type="text" name="q" placeholder="搜索文档" aria-label="搜索文档" />
+    <input type="hidden" name="check_keywords" value="yes" />
+    <input type="hidden" name="area" value="default" />
+  </form>
+</div>
+        </div><div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="导航菜单">
+              <p class="caption" role="heading"><span class="caption-text">用户手册</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="index.html">首页</a></li>
+<li class="toctree-l1"><a class="reference internal" href="document-info.html">文档信息</a></li>
+<li class="toctree-l1"><a class="reference internal" href="getting-started.html">快速开始</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="getting-started.html#id2">开始前检查</a></li>
+<li class="toctree-l2"><a class="reference internal" href="getting-started.html#id3">推荐阅读顺序</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="chapter-01-overview.html">1 引言</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="chapter-01-01.html">1.1 编写目的</a></li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-01-02.html">1.2 背景</a></li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-01-03.html">1.3 术语和定义</a></li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-01-04.html">1.4 参考资料</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="chapter-02-overview.html">2 运行环境要求</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="chapter-02-01.html">2.1 硬件环境</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-02-01.html#id2">2.1.1 服务器资源摘要</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-02-02.html">2.2 支持软件</a></li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-02-03.html">2.3 数据结构</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="chapter-03-overview.html">3 软件配置</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="chapter-03-01.html">3.1 软件安装</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-03-01.html#id2">3.1.1 容器环境与服务启动核查</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-03-02.html">3.2 参数配置</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-03-02.html#id2">3.2.1 盘阵挂载与访问核查</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="chapter-04-overview.html">4 软件综述</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="chapter-04-01.html">4.1 系统功能组成</a></li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-04-02.html">4.2 系统功能导航说明</a></li>
+</ul>
+</li>
+<li class="toctree-l1 current"><a class="reference internal" href="chapter-05-overview.html">5 系统功能操作说明</a><ul class="current">
+<li class="toctree-l2"><a class="reference internal" href="chapter-05-01.html">5.1 系统入口与主界面</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-01.html#id2">5.1.1 登录系统并确认主界面</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-05-02.html">5.2 数据管理</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-02.html#id2">5.2.1 资源浏览器</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-02.html#id3">5.2.1.1 浏览数据卷、目录和文件</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-02.html#id4">5.2.1.2 检索并查看解译成果</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-02.html#id5">5.2.1.3 执行成果入库</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-02.html#id6">5.2.2 数据上传、刷新与影像处理</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-02.html#id7">5.2.2.1 上传数据并检查结果</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-02.html#id8">5.2.2.2 刷新目录与页面缓存</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-02.html#id9">5.2.2.3 构建影像金字塔</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-02.html#id10">5.2.2.4 执行几何校正</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-02.html#id11">5.2.2.5 执行投影变换</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-02.html#id12">5.2.2.6 执行虚拟投影变换</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-05-03.html">5.3 样本制作与管理</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-03.html#id2">5.3.1 样本任务与方案</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-03.html#id3">5.3.1.1 创建并分配样本任务</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-03.html#id4">5.3.1.2 维护样本分类方案</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-03.html#id5">5.3.2 样本标注与质检</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-03.html#id6">5.3.2.1 执行点、线和面标注</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-03.html#id7">5.3.2.2 执行样本质量检查</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-03.html#id8">5.3.3 样本增广、入库与输出</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-03.html#id9">5.3.3.1 创建样本增广任务</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-03.html#id10">5.3.3.2 管理、切分并输出样本瓦片</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-05-04.html">5.4 模型算法开发</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-04.html#id2">5.4.1 在线代码开发与调试</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-04.html#id3">5.4.1.1 选择源程序并进入在线编辑器</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-04.html#id4">5.4.1.2 运行代码并定位错误</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-04.html#id5">5.4.2 环境、参数与版本</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-04.html#id6">5.4.2.1 维护开发环境和镜像</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-04.html#id7">5.4.2.2 配置超参数并管理代码版本</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-04.html#id8">5.4.2.3 归档训练模型</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-05-05.html">5.5 模型训练与运行</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-05.html#id2">5.5.1 训练任务配置与调度</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-05.html#id3">5.5.1.1 创建训练任务</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-05.html#id4">5.5.1.2 查看任务状态和详情</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-05.html#id5">5.5.2 日志、监控与精度验证</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-05.html#id6">5.5.2.1 查看训练日志和资源监控</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-05.html#id7">5.5.2.2 查看训练精度和参数</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-05.html#id8">5.5.3 模型封装、发布与判识预测</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-05.html#id9">5.5.3.1 封装并发布模型</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-05.html#id10">5.5.3.2 创建大幅影像推理任务</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-05.html#id11">5.5.3.3 处理、导出和优化预测成果</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-05.html#id12">5.5.3.4 验证预测精度并抽检成果</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-05-06.html">5.6 可视化工作流</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-06.html#id2">5.6.1 流程设计</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-06.html#id3">5.6.1.1 创建工作流并连接节点</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-06.html#id4">5.6.1.2 添加并配置算法工具箱节点</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-06.html#id5">5.6.2 启动工作流并查看日志</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-05-07.html">5.7 航空遥感智能体</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-07.html#id2">5.7.1 知识问答与数据检索</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-07.html#id3">5.7.1.1 进行专业知识问答和澄清</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-07.html#id4">5.7.1.2 检索时空数据</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-07.html#id5">5.7.2 受控执行与辅助决策</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-07.html#id6">5.7.2.1 核对自动填参与受控执行</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-07.html#id7">5.7.2.2 规划并跟踪智能体任务</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-07.html#id8">5.7.2.3 使用诊断树处理任务异常</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-07.html#id9">5.7.2.4 创建多方案辅助决策</a></li>
+</ul>
+</li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-07.html#id10">5.7.3 生成并复核智能报告</a></li>
+</ul>
+</li>
+<li class="toctree-l2 current"><a class="current reference internal" href="#">5.8 研发协同管理</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="#id2">5.8.1 申请、审核并进入工作空间</a></li>
+<li class="toctree-l3"><a class="reference internal" href="#harborgitlab">5.8.2 Harbor、GitLab与知识库</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="#harbor">5.8.2.1 浏览Harbor镜像仓库</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#gitlab">5.8.2.2 使用GitLab管理源代码</a></li>
+<li class="toctree-l4"><a class="reference internal" href="#ragflow">5.8.2.3 使用RAGFlow创建和维护知识库文档</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-05-09.html">5.9 系统管理</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-05-09.html#id2">5.9.1 用户、角色与审计</a><ul>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-09.html#id3">5.9.1.1 创建和维护用户</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-09.html#id4">5.9.1.2 配置角色权限并核验</a></li>
+<li class="toctree-l4"><a class="reference internal" href="chapter-05-09.html#id5">5.9.1.3 查看资源与审计信息</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="chapter-06-overview.html">6 解译模型库</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="chapter-06-01.html">6.1 算法平台</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-06-01.html#id2">6.1.1 系统模型</a></li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-06-01.html#id3">6.1.2 常用工具</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="chapter-07-overview.html">7 模型集成与运行验证</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="chapter-07-01.html">7.1 功能概述</a></li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-07-02.html">7.2 集成前准备</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-02.html#id2">7.2.1 计算节点与运行环境</a></li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-02.html#id3">7.2.2 文件、权限与服务检查</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-07-03.html">7.3 模型文件与资源准备</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-03.html#id2">7.3.1 准备模型交付件</a></li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-03.html#gpuonnx">7.3.2 在GPU节点导出ONNX</a></li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-03.html#npuom">7.3.3 在NPU节点转换OM</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-07-04.html">7.4 模型接入与参数配置</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-04.html#id2">7.4.1 配置平台环境变量</a></li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-04.html#id3">7.4.2 核对输入、输出与模型解析</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-07-05.html">7.5 模型部署与服务启动</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-05.html#om">7.5.1 执行OM单图验证</a></li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-05.html#npu">7.5.2 构建并启动NPU容器</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-07-06.html">7.6 集成问题处理与配置修正</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-06.html#id2">7.6.1 输出目录配置冲突</a></li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-06.html#id3">7.6.2 模型、输入或形状不匹配</a></li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-06.html#kafka">7.6.3 Kafka上报异常</a></li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-06.html#id4">7.6.4 批量任务部分失败</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-07-07.html">7.7 运行与推理验证</a><ul>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-07.html#id2">7.7.1 执行最小任务</a></li>
+<li class="toctree-l3"><a class="reference internal" href="chapter-07-07.html#id3">7.7.2 执行小批量与异常验证</a></li>
+</ul>
+</li>
+<li class="toctree-l2"><a class="reference internal" href="chapter-07-08.html">7.8 常见问题与注意事项</a></li>
+</ul>
+</li>
+<li class="toctree-l1"><a class="reference internal" href="chapter-08-overview.html">8 运行故障后的恢复过程</a></li>
+<li class="toctree-l1"><a class="reference internal" href="appendix-overview.html">附录：常见问题解答</a></li>
+</ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap"><nav class="wy-nav-top" aria-label="移动版导航菜单" >
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="index.html">航空信息要素智能解译分系统用户帮助中心</a>
+      </nav>
+
+      <div class="wy-nav-content">
+        <div class="rst-content style-external-links">
+          <div role="navigation" aria-label="页面导航">
+  <ul class="wy-breadcrumbs">
+      <li><a href="index.html" class="icon icon-home" aria-label="Home"></a></li>
+          <li class="breadcrumb-item"><a href="chapter-05-overview.html">5 系统功能操作说明</a></li>
+      <li class="breadcrumb-item active">5.8 研发协同管理</li>
+      <li class="wy-breadcrumbs-aside">
+      </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+           <div itemprop="articleBody">
+             
+  <blockquote>
+<div><p>所属章节：<a class="reference internal" href="chapter-05-overview.html"><span class="std std-doc">5 系统功能操作说明</span></a></p>
+</div></blockquote>
+<section id="id1">
+<h1>5.8 研发协同管理<a class="headerlink" href="#id1" title="链接到此标题。"></a></h1>
+<p>模块用途：工作空间承载开发运行环境，Harbor保存镜像，GitLab保存代码，知识库沉淀方法与记录。代码、镜像、环境和文档版本共同支撑训练与复现。</p>
+<p>适用角色：研发人员使用工作空间、镜像、源代码和知识库，项目负责人审批资源与成员，平台管理员维护计算资源、镜像仓库和知识共享边界。</p>
+<p>页面组成：协同功能包含工作空间统计与列表、资源配置、Web终端、Harbor镜像仓库、GitLab代码仓库和知识库。进入外部工具时要核对当前项目和登录身份。</p>
+<section id="id2">
+<h2>5.8.1 申请、审核并进入工作空间<a class="headerlink" href="#id2" title="链接到此标题。"></a></h2>
+<p>功能说明：工作空间将代码、环境、数据和计算资源隔离在项目范围内。申请需要说明用途和资源，审核通过后方可创建或启用。</p>
+<p>适用用户：研发人员使用工作空间、镜像、源代码和知识库，项目负责人审批资源与成员，平台管理员维护计算资源、镜像仓库和知识共享边界。</p>
+<p>入口路径：左侧导航“研发协同管理”→“工作空间与算力”</p>
+<p>页面布局：协同功能包含工作空间统计与列表、资源配置、Web终端、Harbor镜像仓库、GitLab代码仓库和知识库。进入外部工具时要核对当前项目和登录身份。</p>
+<p>操作前提：项目和成员关系已建立；已明确所需资源、镜像和使用期限。</p>
+<p>参数与字段：操作“申请、审核并进入工作空间”时，页面字段应按“对象—配置—输出—状态”的顺序核对。对象类字段用于确定项目、任务、数据、模型或成员；配置类字段决定处理方式；输出类字段决定成果名称和保存位置；状态类字段用于判断是否已经受理、运行或完成。</p>
+<p>操作步骤：</p>
+<ol class="arabic simple">
+<li><p>展开“研发管理协同”，进入工作空间管理。</p></li>
+<li><p>新建申请，填写项目、用途、资源需求、镜像和有效期。</p></li>
+<li><p>提交后在列表查看审核状态；审核人员核对资源和权限后处理。</p></li>
+<li><p>审核通过后创建或启动工作空间，等待状态就绪。</p></li>
+<li><p>进入工作空间验证终端、目录、代码和设备是否可用。</p></li>
+</ol>
+<p class="figure-caption">图5.200展示了工作空间项目审核入口。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-200" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-200.png" alt="工作空间项目审核入口">
+  <figcaption>图5.200 工作空间项目审核入口</figcaption>
+</figure>
+<p>此处的完成标志是页面已经接受当前操作并显示可追踪的对象或状态。对长任务还需进入列表、日志或监控页面继续判断，不能只以弹窗关闭作为成功依据。</p>
+<p class="figure-caption">图5.201展示了工作空间项目审核结果。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-201" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-201.png" alt="工作空间项目审核结果">
+  <figcaption>图5.201 工作空间项目审核结果</figcaption>
+</figure>
+<p>确认本步骤后，应保持输入、任务和输出之间的名称关联。需要返回列表时，使用本步骤产生的任务名、时间或结果位置重新定位，避免与同名历史记录混淆。</p>
+<p class="figure-caption">图5.202展示了资源池创建入口。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-202" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-202.png" alt="资源池创建入口">
+  <figcaption>图5.202 资源池创建入口</figcaption>
+</figure>
+<p>完成<a href="#fig-05-202">图5.202</a>所示步骤后，检查当前选择或配置是否仍显示在页面中，并记录任务名称、版本或输出位置。若页面未进入预期状态，先处理当前异常，不要跳过步骤继续提交。</p>
+<p class="figure-caption">图5.203展示了资源池创建结果。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-203" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-203.png" alt="资源池创建结果">
+  <figcaption>图5.203 资源池创建结果</figcaption>
+</figure>
+<p>页面变化与文字步骤一致时，可继续后续操作；如对象、按钮或状态与<a href="#fig-05-203">图5.203</a>不一致，应复核筛选条件、权限和前一步保存结果，避免在错误对象上继续处理。</p>
+<p class="figure-caption">图5.204展示了工作空间项目资源分配。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-204" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-204.png" alt="工作空间项目资源分配">
+  <figcaption>图5.204 工作空间项目资源分配</figcaption>
+</figure>
+<p>此处的完成标志是页面已经接受当前操作并显示可追踪的对象或状态。对长任务还需进入列表、日志或监控页面继续判断，不能只以弹窗关闭作为成功依据。</p>
+<p class="figure-caption">图5.205展示了工作空间创建。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-205" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-205.png" alt="工作空间创建">
+  <figcaption>图5.205 工作空间创建</figcaption>
+</figure>
+<p>确认本步骤后，应保持输入、任务和输出之间的名称关联。需要返回列表时，使用本步骤产生的任务名、时间或结果位置重新定位，避免与同名历史记录混淆。</p>
+<p class="figure-caption">图5.206展示了工作空间连接。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-206" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-206.png" alt="工作空间连接">
+  <figcaption>图5.206 工作空间连接</figcaption>
+</figure>
+<p>完成<a href="#fig-05-206">图5.206</a>所示步骤后，检查当前选择或配置是否仍显示在页面中，并记录任务名称、版本或输出位置。若页面未进入预期状态，先处理当前异常，不要跳过步骤继续提交。</p>
+<p class="figure-caption">图5.207展示了工作空间申请配置。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-207" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-207.png" alt="工作空间申请配置">
+  <figcaption>图5.207 工作空间申请配置</figcaption>
+</figure>
+<p>页面变化与文字步骤一致时，可继续后续操作；如对象、按钮或状态与<a href="#fig-05-207">图5.207</a>不一致，应复核筛选条件、权限和前一步保存结果，避免在错误对象上继续处理。</p>
+<p>完成判据：工作空间申请已提交并形成可追踪记录；审核通过后空间可启动，进入后显示的镜像与资源配置和申请内容一致。</p>
+<p>异常处理：审核未通过时查看原因并修正申请；空间长时间启动中时记录时间和空间编号，联系资源管理员。</p>
+</section>
+<section id="harborgitlab">
+<h2>5.8.2 Harbor、GitLab与知识库<a class="headerlink" href="#harborgitlab" title="链接到此标题。"></a></h2>
+<section id="harbor">
+<h3>5.8.2.1 浏览Harbor镜像仓库<a class="headerlink" href="#harbor" title="链接到此标题。"></a></h3>
+<p>功能说明：Harbor用于查看项目、镜像仓库、制品和标签。用户应以镜像名称和不可混淆的版本标签选择运行环境。</p>
+<p>适用用户：研发人员使用工作空间、镜像、源代码和知识库，项目负责人审批资源与成员，平台管理员维护计算资源、镜像仓库和知识共享边界。</p>
+<p>入口路径：左侧导航“研发协同管理”→“Harbor、GitLab与知识库”</p>
+<p>页面布局：协同功能包含工作空间统计与列表、资源配置、Web终端、Harbor镜像仓库、GitLab代码仓库和知识库。进入外部工具时要核对当前项目和登录身份。</p>
+<p>操作前提：管理员已提供受控访问入口和权限；当前账号只访问授权项目。</p>
+<p>参数与字段：操作“浏览Harbor镜像仓库”时，页面字段应按“对象—配置—输出—状态”的顺序核对。对象类字段用于确定项目、任务、数据、模型或成员；配置类字段决定处理方式；输出类字段决定成果名称和保存位置；状态类字段用于判断是否已经受理、运行或完成。</p>
+<p>操作步骤：</p>
+<ol class="arabic simple">
+<li><p>从模型算法开发或研发协同入口进入镜像仓库。</p></li>
+<li><p>选择授权项目，打开目标仓库。</p></li>
+<li><p>查看制品、标签、摘要和更新时间，确认需要的版本。</p></li>
+<li><p>在模板、工作空间或训练任务中使用确认后的镜像名称和标签。</p></li>
+<li><p>变更或删除镜像前核对是否被项目和任务引用。</p></li>
+</ol>
+<p class="figure-caption">图5.208展示了镜像新增。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-208" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-208.png" alt="镜像新增">
+  <figcaption>图5.208 镜像新增</figcaption>
+</figure>
+<p>此处的完成标志是页面已经接受当前操作并显示可追踪的对象或状态。对长任务还需进入列表、日志或监控页面继续判断，不能只以弹窗关闭作为成功依据。</p>
+<p class="figure-caption">图5.209展示了镜像查询和浏览。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-209" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-209.png" alt="镜像查询和浏览">
+  <figcaption>图5.209 镜像查询和浏览</figcaption>
+</figure>
+<p>确认本步骤后，应保持输入、任务和输出之间的名称关联。需要返回列表时，使用本步骤产生的任务名、时间或结果位置重新定位，避免与同名历史记录混淆。</p>
+<p class="figure-caption">图5.210展示了镜像权限分配。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-210" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-210.png" alt="镜像权限分配">
+  <figcaption>图5.210 镜像权限分配</figcaption>
+</figure>
+<p>完成<a href="#fig-05-210">图5.210</a>所示步骤后，检查当前选择或配置是否仍显示在页面中，并记录任务名称、版本或输出位置。若页面未进入预期状态，先处理当前异常，不要跳过步骤继续提交。</p>
+<p class="figure-caption">图5.211展示了工作空间快照。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-211" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-211.png" alt="工作空间快照">
+  <figcaption>图5.211 工作空间快照</figcaption>
+</figure>
+<p>页面变化与文字步骤一致时，可继续后续操作；如对象、按钮或状态与<a href="#fig-05-211">图5.211</a>不一致，应复核筛选条件、权限和前一步保存结果，避免在错误对象上继续处理。</p>
+<p>完成判据：目标镜像和标签可见，任务配置中的镜像版本与仓库一致。</p>
+<p>异常处理：无权限时联系管理员；拉取失败时核对名称、标签、网络和证书。不得把Harbor凭据写入手册或脚本。</p>
+<p>Harbor用于集中管理镜像项目、仓库、制品和标签。现场<a href="#fig-05-212">图5.212</a>可确认访问地址为192.168.100.41:5005；登录账号和密码以授权信息为准，手册不记录真实密码。登录后先选择Project，再进入Repository和Artifact，避免在错误项目中执行删除或复制。</p>
+<p>在浏览器打开Harbor地址，输入授权账号和密码后登录。<a href="#fig-05-212">图5.212</a>中的账号字段仅用于展示入口，实际使用应遵循最小权限原则，禁止在共享终端保存密码。</p>
+<figure id="fig-05-212" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-212.png" alt="Harbor登录入口">
+  <figcaption>图5.212 Harbor登录入口</figcaption>
+</figure>
+<p>登录后进入Projects，核对项目名称、访问级别、仓库数量和存储配额。项目访问级别不应仅凭页面名称推断，权限调整由管理员审批。</p>
+<figure id="fig-05-213" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-213.png" alt="Harbor项目列表">
+  <figcaption>图5.213 Harbor项目列表</figcaption>
+</figure>
+<p>选择业务项目后进入Repositories，查看镜像仓库名称、制品数量和最近推送时间。搜索或筛选时应记录项目与仓库的完整层级。</p>
+<figure id="fig-05-214" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-214.png" alt="Harbor项目仓库列表">
+  <figcaption>图5.214 Harbor项目仓库列表</figcaption>
+</figure>
+<p>进入library等基础项目，可查看公共基础镜像仓库。调用前核对目标架构、标签和更新时间，避免将x86镜像用于ARM节点或使用无标签制品。</p>
+<figure id="fig-05-215" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-215.png" alt="Harbor基础镜像仓库">
+  <figcaption>图5.215 Harbor基础镜像仓库</figcaption>
+</figure>
+<p>进入具体Repository的Artifacts页，查看摘要、标签、大小和推送时间。部署时优先记录不可变摘要；删除、复制和重新标记属于高风险操作，应确认引用关系和回滚方案。</p>
+<figure id="fig-05-216" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-216.png" alt="Harbor镜像制品与标签">
+  <figcaption>图5.216 Harbor镜像制品与标签</figcaption>
+</figure>
+<p>完成判据：能够在正确项目中定位目标仓库和制品，标签、摘要、大小及架构信息与部署记录一致。若仓库不可见或拉取失败，依次检查项目权限、登录状态、标签拼写、节点网络和证书配置，不得通过关闭证书校验作为长期处理方式。</p>
+</section>
+<section id="gitlab">
+<h3>5.8.2.2 使用GitLab管理源代码<a class="headerlink" href="#gitlab" title="链接到此标题。"></a></h3>
+<p>功能说明：GitLab用于浏览项目、分支、提交和变更记录。代码提交应与开发任务、模型版本和运行结果建立对应关系。</p>
+<p>适用用户：研发人员使用工作空间、镜像、源代码和知识库，项目负责人审批资源与成员，平台管理员维护计算资源、镜像仓库和知识共享边界。</p>
+<p>入口路径：左侧导航“研发协同管理”→“Harbor、GitLab与知识库”</p>
+<p>页面布局：协同功能包含工作空间统计与列表、资源配置、Web终端、Harbor镜像仓库、GitLab代码仓库和知识库。进入外部工具时要核对当前项目和登录身份。</p>
+<p>操作前提：仓库和成员权限已配置；当前分支和项目提交规范明确。</p>
+<p>参数与字段：操作“使用GitLab管理源代码”时，页面字段应按“对象—配置—输出—状态”的顺序核对。对象类字段用于确定项目、任务、数据、模型或成员；配置类字段决定处理方式；输出类字段决定成果名称和保存位置；状态类字段用于判断是否已经受理、运行或完成。</p>
+<p>操作步骤：</p>
+<ol class="arabic simple">
+<li><p>从“源代码管理”进入GitLab并选择授权项目。</p></li>
+<li><p>查看仓库文件、分支和最近提交，确认开发基线。</p></li>
+<li><p>在工作空间完成修改后查看变更，填写准确提交说明。</p></li>
+<li><p>提交到项目允许的分支，并按流程发起合并或审查。</p></li>
+<li><p>在模型或任务记录中引用最终提交版本。</p></li>
+</ol>
+<p>完成判据：提交可在项目中检索，分支和提交说明正确；模型或任务能够追溯到对应代码版本。</p>
+<p>异常处理：认证失败时重新核对授权，不把访问令牌写入文档；证书异常应联系管理员配置可信证书。</p>
+</section>
+<section id="ragflow">
+<h3>5.8.2.3 使用RAGFlow创建和维护知识库文档<a class="headerlink" href="#ragflow" title="链接到此标题。"></a></h3>
+<p>功能说明：知识库用于沉淀项目说明、操作规范、问题处理和版本记录。文档内容应避免包含密码、访问令牌和真实敏感配置。</p>
+<p>适用用户：研发人员使用工作空间、镜像、源代码和知识库，项目负责人审批资源与成员，平台管理员维护计算资源、镜像仓库和知识共享边界。</p>
+<p>入口路径：左侧导航“研发协同管理”→“Harbor、GitLab与知识库”</p>
+<p>页面布局：协同功能包含工作空间统计与列表、资源配置、Web终端、Harbor镜像仓库、GitLab代码仓库和知识库。进入外部工具时要核对当前项目和登录身份。</p>
+<p>操作前提：已登录授权知识库空间；文档目录和访问范围明确。</p>
+<p>参数与字段：操作“创建和维护知识库文档”时，页面字段应按“对象—配置—输出—状态”的顺序核对。对象类字段用于确定项目、任务、数据、模型或成员；配置类字段决定处理方式；输出类字段决定成果名称和保存位置；状态类字段用于判断是否已经受理、运行或完成。</p>
+<p>操作步骤：</p>
+<ol class="arabic simple">
+<li><p>从“知识库”入口进入授权空间。</p></li>
+<li><p>选择合适目录，新建文档并填写清晰标题。</p></li>
+<li><p>录入正文、表格和必要附件，引用项目内受控资料。</p></li>
+<li><p>设置合适的访问范围并保存。</p></li>
+<li><p>重新打开文档，核对格式和版本记录。</p></li>
+</ol>
+<p class="figure-caption">图5.217展示了知识库创建。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-217" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-217.png" alt="知识库创建">
+  <figcaption>图5.217 知识库创建</figcaption>
+</figure>
+<p>此处的完成标志是页面已经接受当前操作并显示可追踪的对象或状态。对长任务还需进入列表、日志或监控页面继续判断，不能只以弹窗关闭作为成功依据。</p>
+<p class="figure-caption">图5.218展示了文档创建。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-218" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-218.png" alt="文档创建">
+  <figcaption>图5.218 文档创建</figcaption>
+</figure>
+<p>确认本步骤后，应保持输入、任务和输出之间的名称关联。需要返回列表时，使用本步骤产生的任务名、时间或结果位置重新定位，避免与同名历史记录混淆。</p>
+<p class="figure-caption">图5.219展示了文档浏览。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-219" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-219.png" alt="文档浏览">
+  <figcaption>图5.219 文档浏览</figcaption>
+</figure>
+<p>完成<a href="#fig-05-219">图5.219</a>所示步骤后，检查当前选择或配置是否仍显示在页面中，并记录任务名称、版本或输出位置。若页面未进入预期状态，先处理当前异常，不要跳过步骤继续提交。</p>
+<p class="figure-caption">图5.220展示了文档版本管理。请核对页面标题、当前对象和可见状态，确认与本步骤一致后再继续操作。</p>
+<figure id="fig-05-220" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-220.png" alt="文档版本管理">
+  <figcaption>图5.220 文档版本管理</figcaption>
+</figure>
+<p>页面变化与文字步骤一致时，可继续后续操作；如对象、按钮或状态与<a href="#fig-05-220">图5.220</a>不一致，应复核筛选条件、权限和前一步保存结果，避免在错误对象上继续处理。</p>
+<p>完成判据：文档可在目标目录检索，授权人员能够访问，版本记录存在。</p>
+<p>异常处理：无法保存时检查空间权限和必填项；发现敏感信息应立即移除并按安全流程处理。</p>
+<p>操作核对：申请工作空间前应确认用途、运行环境、资源需求和名称，提交后在申请或工作空间列表查看状态。审核通过与资源实际可用是两个阶段，只有工作空间状态正常且能够进入，才可开始开发。多人协同时应明确空间、项目、代码仓库、镜像和知识库的访问范围。</p>
+<p>虚拟机与终端：进入虚拟机列表后先查看目标虚拟机状态，再打开Web终端。终端连接后通过当前目录和环境信息确认连接对象，执行克隆代码、查看文件或运行命令前记录所在路径。连接中断时先确认虚拟机是否仍在运行，再重新建立会话，不应重复创建虚拟机。</p>
+<p>Harbor与GitLab：Harbor用于查看项目、仓库、制品和标签，GitLab用于源代码与版本管理。选择镜像或代码时应同时记录项目、仓库、标签或分支和版本。成员、角色、镜像权限或代码权限调整会影响其他用户，变更前核对对象和范围，变更后用相应账号或列表状态确认权限已生效。</p>
+<p>知识库：创建或维护知识库文档时，应使用明确标题和版本说明，将操作规范、问题处理和项目资料放入对应空间。编辑后确认页面已保存并能再次打开；历史版本用于追溯，不应随意删除。知识库中的说明应与当前系统页面保持一致，发现菜单或字段变更时同步更新。</p>
+<p>完成判据与异常：工作空间可进入、终端可连接、代码和镜像可按权限访问、文档可查且变更有记录，才表示协同环境准备完成。申请失败时检查资源与审批信息，终端失败时检查虚拟机状态，仓库或镜像不可见时检查项目成员和角色，不应通过共享完整凭据绕过权限。</p>
+<p>RAGFlow提供知识库、文件上传、解析分块和检索问答能力。现场材料可确认访问入口为192.168.10.54:18085，并能够进入“航遥知识库”文件列表；<a href="#fig-05-221">图5.221</a>显示16个文件及分块数，但不能据此证明所有新上传文件均已成功完成解析。</p>
+<p>打开RAGFlow后，从知识库卡片进入“航遥知识库”。进入前核对知识库名称，避免将内部资料上传到错误知识库。</p>
+<figure id="fig-05-221" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-221.png" alt="RAGFlow知识库入口">
+  <figcaption>图5.221 RAGFlow知识库入口</figcaption>
+</figure>
+<p>在文件列表单击“新增文件”完成上传，再对目标文件启动解析。上传只表示文件已进入列表；解析还要执行内容提取、切分和向量嵌入，两者不能写成同一完成状态。</p>
+<figure id="fig-05-222" class="manual-figure">
+  <img src="_static/images/chapter-05/figure-05-222.png" alt="RAGFlow文件列表与解析入口">
+  <figcaption>图5.222 RAGFlow文件列表与解析入口</figcaption>
+</figure>
+<p>完成判据：文件出现在列表，解析状态结束且分块数符合文档内容，并可通过检索测试命中相应片段。<a href="#fig-05-222">图5.222</a>只确认文件列表和部分分块信息，新增文件的最终解析成功状态待现场核实。</p>
+<p>解析失败时，先检查文件格式、大小、数量限制、解析器日志和Embedding服务。BAAI/bge-small-en-v1.5属于Embedding模型，用于把文档分块转换为向量；Embedding服务不可用、模型不可访问或资源不足都可能导致解析失败。上传数量或大小限制可能来自前端、反向代理、服务端配置或资源配额，应根据日志定位，不能仅凭页面提示猜测。</p>
+<p>后续拟部署方案为Qwen3-Embedding-0.6B配合vLLM-Ascend，在Ascend服务器上向RAGFlow提供Embedding服务。该方案尚未由本批材料证明已部署运行，必须与当前现场状态分开记录；完成部署后还需验证模型服务、RAGFlow连接、文档解析和检索结果。</p>
+</section>
+</section>
+</section>
+
+
+           </div>
+          </div>
+          <footer>
+  <nav class="help-pager" aria-label="相邻页面导航">
+      <a href="chapter-05-07.html" class="help-pager__card help-pager__card--prev" title="上一页：5.7 航空遥感智能体" accesskey="p" rel="prev">
+        <span class="help-pager__arrow" aria-hidden="true">←</span>
+        <span class="help-pager__text"><small>上一页</small><strong>5.7 航空遥感智能体</strong></span>
+      </a>
+      <a href="chapter-05-09.html" class="help-pager__card help-pager__card--next" title="下一页：5.9 系统管理" accesskey="n" rel="next">
+        <span class="help-pager__text"><small>下一页</small><strong>5.9 系统管理</strong></span>
+        <span class="help-pager__arrow" aria-hidden="true">→</span>
+      </a>
+  </nav>
+  <div class="help-footer">航空信息要素智能解译分系统用户帮助中心</div>
+</footer>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script>
+      jQuery(function () {
+          SphinxRtdTheme.Navigation.enable(true);
+      });
+  </script> 
+
+</body>
+</html>
